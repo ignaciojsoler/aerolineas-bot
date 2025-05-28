@@ -12445,3 +12445,843 @@
 {"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-07-15 | 19:20 | $141075 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-26 23:30:43"}
 {"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-07-16 | 12:40 | $473827 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-26 23:30:43"}
 {"level":"info","message":"Buscando vuelos de ROS a IGR para July 2025","service":"aerolineas-bot","timestamp":"2025-05-26 23:30:43"}
+{"level":"info","message":"Programando búsqueda de vuelos cada */30 * * * *","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:31"}
+{"level":"info","message":"Iniciando búsqueda de vuelos...","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:31"}
+{"level":"info","message":"Buscando vuelos para el mes de June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:31"}
+{"level":"info","message":"Buscando vuelos de ROS,BUE a MDZ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:31"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos a MDZ para June 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:32"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:26:32"}
+{"level":"info","message":"Buscando vuelos para el mes de July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:32"}
+{"level":"info","message":"Buscando vuelos de ROS,BUE a MDZ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:32"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos a MDZ para July 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:32"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:26:32"}
+{"level":"info","message":"Buscando vuelos para el mes de August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:32"}
+{"level":"info","message":"Buscando vuelos de ROS,BUE a MDZ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:32"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos a MDZ para August 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:32"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:26:32"}
+{"level":"info","message":"No se encontraron vuelos por debajo del precio máximo configurado","service":"aerolineas-bot","timestamp":"2025-05-27 20:26:32"}
+{"level":"info","message":"Iniciando búsqueda de vuelos...","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:00"}
+{"level":"info","message":"Buscando vuelos para el mes de June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:00"}
+{"level":"info","message":"Buscando vuelos de ROS,BUE a MDZ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:00"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos a MDZ para June 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:01"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:30:01"}
+{"level":"info","message":"Buscando vuelos para el mes de July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:01"}
+{"level":"info","message":"Buscando vuelos de ROS,BUE a MDZ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:01"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos a MDZ para July 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:01"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:30:01"}
+{"level":"info","message":"Buscando vuelos para el mes de August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:01"}
+{"level":"info","message":"Buscando vuelos de ROS,BUE a MDZ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:01"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos a MDZ para August 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:01"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:30:01"}
+{"level":"info","message":"No se encontraron vuelos por debajo del precio máximo configurado","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:01"}
+{"level":"info","message":"Programando búsqueda de vuelos cada */30 * * * *","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:25"}
+{"level":"info","message":"Iniciando búsqueda de vuelos...","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:25"}
+{"level":"info","message":"Buscando vuelos para el mes de June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:25"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:25"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos de ROS a MDZ para June 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:30:26"}
+{"level":"info","message":"Buscando vuelos de BUE a MDZ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos de BUE a MDZ para June 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:30:26"}
+{"level":"info","message":"Buscando vuelos para el mes de July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos de ROS a MDZ para July 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:30:26"}
+{"level":"info","message":"Buscando vuelos de BUE a MDZ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos de BUE a MDZ para July 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:30:26"}
+{"level":"info","message":"Buscando vuelos para el mes de August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos de ROS a MDZ para August 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:30:26"}
+{"level":"info","message":"Buscando vuelos de BUE a MDZ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:26"}
+{"0":"R","1":"e","10":"i","11":"l","12":"e","13":"d","14":" ","15":"w","16":"i","17":"t","18":"h","19":" ","2":"q","20":"s","21":"t","22":"a","23":"t","24":"u","25":"s","26":" ","27":"c","28":"o","29":"d","3":"u","30":"e","31":" ","32":"4","33":"0","34":"1","4":"e","5":"s","6":"t","7":" ","8":"f","9":"a","level":"error","message":"Error buscando vuelos de BUE a MDZ para August 2025:","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:27"}
+{"description":"Unauthorized","errorMessage":"core.gateway.access-denied","level":"error","message":"Detalles del error:","service":"aerolineas-bot","statusCode":401,"timestamp":"2025-05-27 20:30:27"}
+{"level":"info","message":"No se encontraron vuelos por debajo del precio máximo configurado","service":"aerolineas-bot","timestamp":"2025-05-27 20:30:27"}
+{"level":"info","message":"Programando búsqueda de vuelos cada */30 * * * *","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:04"}
+{"level":"info","message":"Iniciando búsqueda de vuelos...","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:04"}
+{"level":"info","message":"Buscando vuelos para el mes de June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:04"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-01 | 08:50 | $402022 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:06"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-03 | 08:35 | $281698 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-04 | 10:40 | $146226 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-05 | 15:05 | $460292 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-06 | 06:00 | $305072 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-07 | 11:35 | $146226 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-08 | 08:50 | $310687 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-10 | 08:25 | $272532 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-11 | 10:40 | $277287 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-12 | 08:20 | $294103 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-13 | 06:20 | $352911 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-14 | 11:35 | $277287 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-15 | 08:50 | $362322 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-16 | 08:15 | $362322 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-17 | 08:25 | $183816 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-18 | 10:40 | $124097 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-19 | 08:20 | $294103 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-20 | 14:30 | $155604 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-21 | 11:35 | $107692 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-22 | 08:50 | $237830 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-23 | 08:15 | $716110 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-24 | 13:10 | $287032 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-25 | 10:40 | $107692 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-26 | 08:20 | $167470 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Buscando vuelos de BUE a MDZ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:07"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-01 | 08:30 | $74948 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-02 | 19:05 | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-03 | 06:20 | $66218 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-04 | 06:05 | $66218 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-05 | 13:45 | $66218 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-06 | 04:45 | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-07 | 04:45 | $74948 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-08 | 08:30 | $74948 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-09 | 19:05 | $66218 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-10 | 13:00 | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-11 | 04:55 | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-12 | 04:45 | $105709 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-13 | 09:15 | $239416 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-14 | 04:45 | $122056 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-15 | 07:05 | $105709 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-16 | 04:45 | $105709 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-17 | 19:05 | $105709 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-18 | 04:20 | $105709 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-19 | 13:45 | $105709 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-20 | 18:55 | $74948 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-21 | 07:50 | $66218 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-22 | 07:05 | $122056 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-23 | 04:55 | $122056 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-24 | 07:50 | $66218 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-25 | 06:05 | $74948 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-26 | 13:45 | $105709 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Buscando vuelos para el mes de July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:09"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-01 | 13:05 | $169231 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-02 | 10:30 | $102922 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-03 | 08:20 | $159781 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-04 | 09:40 | $194298 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-05 | 11:45 | $252405 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-07 | 09:00 | $308349 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-08 | 13:05 | $160901 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-09 | 10:30 | $134500 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-10 | 15:10 | $151451 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-11 | 09:40 | $192026 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-12 | 09:45 | $236940 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-13 | 14:15 | $474848 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-14 | 09:00 | $180871 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-15 | 13:05 | $251618 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-16 | 10:30 | $158912 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Buscando vuelos de BUE a MDZ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:11"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-01 | 08:30 | $70519 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:13"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-02 | 07:15 | $63921 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:13"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-03 | 14:05 | $70519 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:13"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-04 | 17:10 | $63921 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:13"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-05 | 06:50 | $80152 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:13"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-06 | 09:40 | $80152 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:13"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-07 | 14:30 | $80152 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:13"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-08 | 07:50 | $80152 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:13"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-09 | 07:15 | $80152 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:13"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-10 | 18:00 | $70519 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:13"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-11 | 07:40 | $70519 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:13"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-12 | 04:35 | $132123 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:14"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-13 | 09:40 | $132123 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:14"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-14 | 07:15 | $132123 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:14"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-15 | 06:20 | $80152 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:14"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-16 | 07:15 | $132123 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:14"}
+{"level":"info","message":"Buscando vuelos para el mes de August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:14"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:14"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-01 | 09:40 | $160901 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-02 | 14:05 | $159315 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-03 | 15:05 | $787618 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-04 | 09:00 | $308349 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-05 | 13:05 | $282252 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-06 | 10:30 | $116400 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-07 | 15:05 | $100868 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-08 | 09:40 | $194298 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-09 | 11:45 | $72900 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-10 | 15:15 | $173993 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-11 | 12:40 | $110502 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-12 | 13:05 | $115411 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-13 | 12:40 | $115411 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-14 | 15:05 | $185668 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-15 | 09:40 | $340328 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-16 | 11:45 | $116400 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Buscando vuelos de BUE a MDZ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:15"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-01 | 07:30 | $75223 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-02 | 06:50 | $80152 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-03 | 07:05 | $59232 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-04 | 07:15 | $65667 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-05 | 06:20 | $70519 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-06 | 14:40 | $69195 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-07 | 17:05 | $70519 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-08 | 07:30 | $75223 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-09 | 07:50 | $80152 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-10 | 06:10 | $65667 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-11 | 08:40 | $65667 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-12 | 08:40 | $65667 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-13 | 07:10 | $75223 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-14 | 07:45 | $108928 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-15 | 11:05 | $111743 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-16 | 07:50 | $80152 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Se encontraron 1 vuelos por debajo de $60000","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:18"}
+{"level":"info","message":"Notificación enviada con 1 vuelos encontrados","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:21"}
+{"level":"info","message":"- BUE-MDZ | $59232 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:33:21"}
+{"level":"info","message":"Programando búsqueda de vuelos cada */30 * * * *","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:25"}
+{"level":"info","message":"Iniciando búsqueda de vuelos...","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:25"}
+{"level":"info","message":"Buscando vuelos para el mes de June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:25"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:25"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-01 | 08:50 | $402022 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-03 | 08:35 | $281698 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-04 | 10:40 | $146226 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-05 | 15:05 | $460292 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-06 | 06:00 | $305072 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-07 | 11:35 | $146226 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-08 | 08:50 | $310687 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-10 | 08:25 | $272532 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-11 | 10:40 | $277287 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-12 | 08:20 | $294103 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-13 | 06:20 | $352911 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-14 | 11:35 | $277287 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-15 | 08:50 | $362322 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-16 | 08:15 | $362322 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-17 | 08:25 | $183816 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-18 | 10:40 | $124097 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-19 | 08:20 | $294103 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-20 | 14:30 | $155604 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-21 | 11:35 | $107692 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-22 | 08:50 | $237830 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-23 | 08:15 | $716110 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-24 | 13:10 | $287032 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-25 | 10:40 | $107692 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-26 | 08:20 | $167470 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Buscando vuelos de ROS a MDQ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:28"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-01 | 22:20 | $151488 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-02 | 20:05 | $258102 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-03 | 20:35 | $135150 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-04 | 21:00 | $83647 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-05 | 19:50 | $189119 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-06 | 06:00 | $184772 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-07 | 20:05 | $166128 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-08 | 22:20 | $88096 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-09 | 20:05 | $258102 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-10 | 13:10 | $352893 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-11 | 21:00 | $283622 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-12 | 19:50 | $149439 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-13 | 06:20 | $156365 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-14 | 20:05 | $139675 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-15 | 22:20 | $83647 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-16 | 20:05 | $130538 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-17 | 20:35 | $83647 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-18 | 21:00 | $149439 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-19 | 19:50 | $139675 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-20 | 19:25 | $83647 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-21 | 20:05 | $76958 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-22 | 22:20 | $83647 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-23 | 20:05 | $355350 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-24 | 20:35 | $122986 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-25 | 21:00 | $189119 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-26 | 19:50 | $137244 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Buscando vuelos de ROS a JUJ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-01 | 21:20 | $334055 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-02 | 20:05 | $522372 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-03 | 20:35 | $324543 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-04 | 21:00 | $221803 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-05 | 19:50 | $226150 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-06 | 06:00 | $221803 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-07 | 20:05 | $226150 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-08 | 22:20 | $226150 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-09 | 20:05 | $365505 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-10 | 08:25 | $286896 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-11 | 21:00 | $249318 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-12 | 19:50 | $173824 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-13 | 06:20 | $300391 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-14 | 20:05 | $300391 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-15 | 21:20 | $195843 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-16 | 20:05 | $324543 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-17 | 08:25 | $144527 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-18 | 21:00 | $430054 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-19 | 19:50 | $300391 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-20 | 06:20 | $191496 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-21 | 20:05 | $184706 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-22 | 22:20 | $191496 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-23 | 20:05 | $201607 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-24 | 20:35 | $201607 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-25 | 08:15 | $144527 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-26 | 08:20 | $150649 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Buscando vuelos de BUE a MDZ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:33"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-01 | 08:30 | $74948 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-02 | 19:05 | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-03 | 06:20 | $66218 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-04 | 06:05 | $66218 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-05 | 13:45 | $66218 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-06 | 04:45 | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-07 | 04:45 | $74948 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-08 | 08:30 | $74948 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-09 | 04:45 | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-10 | 13:00 | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-11 | 06:05 | $66218 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-12 | 18:10 | $105709 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-13 | 09:15 | $239416 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-14 | 04:45 | $122056 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-15 | 07:05 | $105709 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-16 | 04:45 | $105709 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-17 | 17:35 | $105709 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-18 | 04:20 | $105709 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-19 | 13:45 | $105709 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-20 | 17:20 | $74948 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-21 | 07:50 | $66218 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-22 | 07:05 | $122056 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-23 | 04:55 | $122056 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-24 | 07:50 | $66218 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-25 | 07:15 | $74948 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-06-26 | 15:55 | $105709 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Buscando vuelos de BUE a MDQ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-01 | 07:45 | $117683 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-02 | 07:15 | $62858 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-03 | 09:05 | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-04 | 07:15 | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-05 | 07:15 | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-06 | 12:30 | $140674 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-07 | 07:15 | $117683 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-08 | 07:45 | $117683 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-09 | 07:15 | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-10 | 09:05 | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-11 | 07:15 | $279093 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-12 | 20:00 | $140674 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-13 | 09:05 | $100993 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-14 | 07:15 | $100993 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-15 | 20:00 | $100993 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-16 | 07:15 | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-17 | 09:05 | $51680 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-18 | 07:15 | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-19 | 07:15 | $100993 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-20 | 09:05 | $100993 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-21 | 07:15 | $56225 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-22 | 07:45 | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-23 | 07:15 | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-24 | 09:05 | $279093 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-25 | 07:20 | $51680 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-06-26 | 07:15 | $140674 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Buscando vuelos de BUE a JUJ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:38"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-01 | 14:40 | $251469 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-02 | 17:30 | $177705 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-03 | 14:15 | $177705 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-04 | 06:40 | $240721 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-05 | 07:25 | $177705 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-06 | 16:55 | $177705 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-07 | 05:15 | $177705 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-08 | 07:00 | $177705 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-09 | 17:30 | $77365 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-10 | 17:20 | $77365 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-11 | 17:10 | $359766 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-12 | 12:30 | $177705 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-13 | 06:45 | $125378 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-14 | 09:35 | $177705 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-15 | 07:00 | $240721 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-16 | 07:05 | $147398 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-17 | 14:15 | $62551 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-18 | 06:40 | $291356 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-19 | 12:30 | $240721 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-20 | 17:00 | $147398 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-21 | 09:35 | $147398 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-22 | 08:15 | $147398 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-23 | 07:05 | $147398 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-24 | 07:00 | $147398 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-25 | 17:00 | $62551 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-06-26 | 15:45 | $68600 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Buscando vuelos para el mes de July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:40"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-01 | 13:05 | $169231 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-02 | 10:30 | $102922 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-03 | 08:20 | $159781 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-04 | 09:40 | $194298 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-05 | 11:45 | $252405 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-07 | 09:00 | $308349 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-08 | 13:05 | $160901 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-09 | 10:30 | $134500 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-10 | 15:10 | $151451 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-11 | 09:40 | $192026 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-12 | 09:45 | $236940 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-13 | 14:15 | $474848 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-14 | 09:00 | $180871 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-15 | 13:05 | $251618 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-16 | 10:30 | $158912 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Buscando vuelos de ROS a MDQ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:42"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-01 | 20:35 | $81490 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-02 | 21:20 | $84831 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-03 | 08:20 | $146666 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-04 | 21:20 | $84831 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-05 | 20:25 | $129812 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-06 | 21:15 | $129812 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-07 | 19:50 | $86399 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-08 | 20:35 | $86399 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-09 | 21:20 | $81490 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-10 | 19:50 | $81344 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-11 | 19:25 | $86357 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-12 | 20:25 | $89845 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-13 | 21:15 | $91282 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-14 | 09:00 | $97162 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-15 | 20:35 | $86357 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-07-16 | 21:20 | $83965 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Buscando vuelos de ROS a JUJ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:44"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-01 | 20:35 | $146120 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-02 | 21:20 | $167863 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-03 | 08:20 | $167863 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-04 | 21:20 | $197345 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-05 | 20:25 | $167863 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-06 | 21:15 | $167863 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-07 | 19:50 | $146120 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-08 | 20:35 | $99156 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-09 | 21:20 | $197345 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-10 | 19:50 | $167863 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-11 | 19:25 | $331720 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-12 | 20:25 | $197345 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-13 | 14:15 | $197345 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-14 | 14:15 | $197345 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-15 | 13:05 | $197345 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-07-16 | 21:20 | $328970 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Buscando vuelos de BUE a MDZ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:46"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-01 | 08:30 | $70519 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-02 | 07:15 | $63921 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-03 | 14:05 | $70519 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-04 | 17:10 | $63921 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-05 | 06:50 | $80152 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-06 | 09:40 | $80152 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-07 | 14:30 | $80152 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-08 | 07:50 | $80152 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-09 | 07:15 | $80152 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-10 | 18:00 | $70519 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-11 | 07:40 | $70519 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-12 | 04:35 | $132123 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-13 | 09:40 | $132123 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-14 | 07:15 | $132123 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-15 | 06:20 | $80152 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-07-16 | 07:15 | $132123 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Buscando vuelos de BUE a MDQ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:49"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-01 | 09:05 | $51140 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-02 | 07:15 | $51140 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-03 | 07:15 | $54482 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-04 | 09:05 | $59495 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-05 | 07:15 | $54482 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-06 | 07:25 | $51140 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-07 | 07:30 | $51140 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-08 | 09:05 | $51140 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-09 | 07:15 | $51140 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-10 | 20:15 | $51140 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-11 | 12:00 | $54482 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-12 | 07:15 | $59495 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-13 | 07:25 | $59495 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-14 | 07:30 | $66812 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-15 | 15:50 | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-07-16 | 07:15 | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Buscando vuelos de BUE a JUJ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:51"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-01 | 17:15 | $118021 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-02 | 06:40 | $118021 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-03 | 10:00 | $118021 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-04 | 06:40 | $118021 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-05 | 05:15 | $160082 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-06 | 06:25 | $135789 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-07 | 17:15 | $135789 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-08 | 08:00 | $118021 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-09 | 08:05 | $82817 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-10 | 12:30 | $135789 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-11 | 07:35 | $135789 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-12 | 13:45 | $263042 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-13 | 06:25 | $160082 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-14 | 17:15 | $160082 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-15 | 08:00 | $160082 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-07-16 | 08:05 | $160082 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Buscando vuelos para el mes de August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:54"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-01 | 09:40 | $160901 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-02 | 14:05 | $159315 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-03 | 15:05 | $787618 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-04 | 09:00 | $308349 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-05 | 13:05 | $282252 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-06 | 10:30 | $116400 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-07 | 15:05 | $100868 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-08 | 09:40 | $194298 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-09 | 11:45 | $72900 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-10 | 15:15 | $173993 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-11 | 12:40 | $110502 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-12 | 13:05 | $115411 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-13 | 12:40 | $115411 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-14 | 15:05 | $185668 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-15 | 09:40 | $340328 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-08-16 | 11:45 | $116400 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Buscando vuelos de ROS a MDQ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:56"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-01 | 09:40 | $138336 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-02 | 16:45 | $155335 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-03 | 21:15 | $157537 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-04 | 19:50 | $89845 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-05 | 20:35 | $94754 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-06 | 21:20 | $89845 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-07 | 19:50 | $144180 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-08 | 19:25 | $145489 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-09 | 16:45 | $97162 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-10 | 22:15 | $89845 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-11 | 19:50 | $89845 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-12 | 20:35 | $89845 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-13 | 21:20 | $93675 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-14 | 15:05 | $148977 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-15 | 19:25 | $94754 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-08-16 | 20:25 | $140657 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Buscando vuelos de ROS a JUJ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:45:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-01 | 09:40 | $237557 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-02 | 12:45 | $167863 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-03 | 21:15 | $184110 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-04 | 19:50 | $99156 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-05 | 20:35 | $99156 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-06 | 21:20 | $99156 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-07 | 19:50 | $99156 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-08 | 19:25 | $197345 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-09 | 20:25 | $167863 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-10 | 22:15 | $167863 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-11 | 19:50 | $146120 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-12 | 20:35 | $197345 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-13 | 12:40 | $237557 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-14 | 08:20 | $391625 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-15 | 19:25 | $197345 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-08-16 | 20:25 | $197345 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Buscando vuelos de BUE a MDZ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:01"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-01 | 07:30 | $75223 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-02 | 06:50 | $80152 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-03 | 07:05 | $59232 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-04 | 07:15 | $65667 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-05 | 06:20 | $70519 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-06 | 14:40 | $69195 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-07 | 17:05 | $70519 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-08 | 07:30 | $75223 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-09 | 07:50 | $80152 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-10 | 06:10 | $65667 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-11 | 08:40 | $65667 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-12 | 08:40 | $65667 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-13 | 07:10 | $75223 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-14 | 07:45 | $108928 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-15 | 11:05 | $111743 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDZ | 2025-08-16 | 07:50 | $80152 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Buscando vuelos de BUE a MDQ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:04"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-01 | 12:00 | $59495 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-02 | 07:15 | $66812 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-03 | 09:00 | $59495 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-04 | 07:30 | $59495 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-05 | 15:50 | $59495 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-06 | 08:50 | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-07 | 07:15 | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-08 | 09:05 | $95432 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-09 | 07:15 | $66812 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-10 | 07:25 | $66812 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-11 | 07:30 | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-12 | 15:50 | $59495 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-13 | 07:15 | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-14 | 07:15 | $66812 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-15 | 12:00 | $95432 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-MDQ | 2025-08-16 | 07:15 | $59495 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Buscando vuelos de BUE a JUJ para August 2025","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:06"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-01 | 11:40 | $116230 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-02 | 05:15 | $135789 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-03 | 15:05 | $116230 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-04 | 11:45 | $81621 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-05 | 08:00 | $82817 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-06 | 08:05 | $82817 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-07 | 17:15 | $82817 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-08 | 07:35 | $82817 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-09 | 15:35 | $118021 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-10 | 14:20 | $81621 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-11 | 11:45 | $116230 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-12 | 08:00 | $118021 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-13 | 08:05 | $160082 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-14 | 08:55 | $193519 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-15 | 13:10 | $226164 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Vuelo encontrado: BUE-JUJ | 2025-08-16 | 15:35 | $118021 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Se encontraron 64 vuelos por debajo de $70000","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:08"}
+{"level":"info","message":"Notificación enviada con 64 vuelos encontrados","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $51140 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $51140 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $51140 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $51140 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $51140 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $51140 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $51140 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $51680 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $51680 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $54482 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $54482 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $54482 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $56225 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $56225 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $59232 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $59495 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-JUJ | $62551 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-JUJ | $62551 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $62858 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $63921 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $63921 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $65667 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $65667 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $65667 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $65667 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $66218 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $66218 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $66218 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $66218 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $66218 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $66218 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $66218 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $66812 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $66812 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $66812 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $66812 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDQ | $66812 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-JUJ | $68600 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"- BUE-MDZ | $69195 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-27 20:46:12"}
+{"level":"info","message":"Programando búsqueda de vuelos cada */30 * * * *","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:19"}
+{"level":"info","message":"Iniciando búsqueda de vuelos...","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:19"}
+{"level":"info","message":"Buscando vuelos para el mes de June 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:19"}
+{"level":"info","message":"Buscando vuelos de BUE a MIA para June 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:19"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-01 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-02 | 22:45 | $1214811 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-03 | 13:40 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-04 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-05 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-06 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-07 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-08 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-09 | 22:45 | $1214811 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-10 | 13:40 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-11 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-12 | 08:00 | $1795061 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-13 | 08:00 | $1998630 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-14 | 08:00 | $2372105 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-15 | 08:00 | $1998630 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-16 | 22:45 | $1327014 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-17 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-18 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-19 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-20 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-21 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-22 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-23 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-24 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-25 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-26 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-27 | 22:45 | $1214811 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Buscando vuelos para el mes de July 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Buscando vuelos de BUE a MIA para July 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:21"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-01 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-02 | 22:45 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-03 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-04 | 22:45 | $1434409 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-05 | 22:45 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-06 | 22:45 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-07 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-08 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-09 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-10 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-11 | 22:45 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-12 | 22:45 | $1434409 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-13 | 13:40 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-14 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-15 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-16 | 22:45 | $2307989 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Buscando vuelos para el mes de August 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Buscando vuelos de BUE a MIA para August 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:23"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-01 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-02 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-03 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-04 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-05 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-06 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-07 | 22:45 | $1115432 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-08 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-09 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-10 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-11 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-12 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-13 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-14 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-15 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-16 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"No se encontraron vuelos por debajo del precio máximo configurado","service":"aerolineas-bot","timestamp":"2025-05-28 00:51:25"}
+{"level":"info","message":"Programando búsqueda de vuelos cada */30 * * * *","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:26"}
+{"level":"info","message":"Iniciando búsqueda de vuelos...","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:26"}
+{"level":"info","message":"Buscando vuelos para el mes de June 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:26"}
+{"level":"info","message":"Buscando vuelos de BUE a MIA para June 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:26"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-01 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-02 | 22:45 | $1214811 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-03 | 13:40 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-04 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-05 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-06 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-07 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-08 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-09 | 22:45 | $1214811 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-10 | 13:40 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-11 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-12 | 08:00 | $1795061 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-13 | 08:00 | $1998630 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-14 | 08:00 | $2372105 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-15 | 08:00 | $1998630 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-16 | 22:45 | $1327014 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-17 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-18 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-19 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-20 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-21 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-22 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-23 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-24 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-25 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-26 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-06-27 | 22:45 | $1214811 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Buscando vuelos para el mes de July 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Buscando vuelos de BUE a MIA para July 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:28"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-01 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-02 | 22:45 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-03 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-04 | 22:45 | $1434409 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-05 | 22:45 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-06 | 22:45 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-07 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-08 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-09 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-10 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-11 | 22:45 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-12 | 22:45 | $1434409 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-13 | 13:40 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-14 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-15 | 08:00 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-07-16 | 22:45 | $2307989 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Buscando vuelos para el mes de August 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Buscando vuelos de BUE a MIA para August 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:30"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-01 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-02 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-03 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-04 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-05 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-06 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-07 | 22:45 | $1115432 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-08 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-09 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-10 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-11 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-12 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-13 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-14 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-15 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-08-16 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Buscando vuelos para el mes de September 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Buscando vuelos de BUE a MIA para September 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:32"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-01 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-02 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-03 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-04 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-05 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-06 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-07 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-08 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-09 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-10 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-11 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-12 | 08:00 | $1327014 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-13 | 08:00 | $1610728 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-14 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-15 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-09-16 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Buscando vuelos para el mes de October 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Buscando vuelos de BUE a MIA para October 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:34"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-01 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-02 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-03 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-04 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-05 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-06 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-07 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-08 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-09 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-10 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-11 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-12 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-13 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-14 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-15 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-10-16 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Buscando vuelos para el mes de November 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Buscando vuelos de BUE a MIA para November 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:36"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-01 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-02 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-03 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-04 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-05 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-06 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-07 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-08 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-09 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-10 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-11 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-12 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-13 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-14 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-15 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-11-16 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Buscando vuelos para el mes de December 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Buscando vuelos de BUE a MIA para December 2025","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:37"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-01 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-02 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-03 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-04 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-05 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-06 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-07 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-08 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-09 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-10 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-11 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-12 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-13 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-14 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-15 | 08:00 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2025-12-16 | 22:45 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Buscando vuelos para el mes de January 2026","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Buscando vuelos de BUE a MIA para January 2026","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:39"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-01 | 15:15 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-02 | 08:00 | $1727739 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-03 | 08:00 | $2059540 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-04 | 15:15 | $1727739 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-05 | 15:15 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-06 | 15:15 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-07 | 15:15 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-08 | 15:15 | $1434409 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-09 | 15:15 | $1610728 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-10 | 08:00 | $1610728 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-11 | 15:15 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-12 | 15:15 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-13 | 15:15 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-14 | 15:15 | $1115432 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-15 | 15:15 | $1214811 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-16 | 08:00 | $1610728 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"No se encontraron vuelos por debajo del precio máximo configurado","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}

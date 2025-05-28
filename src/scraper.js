@@ -27,70 +27,66 @@ class FlightScraper {
         const allFlights = [];
         const monthsToSearch = config.search.months || [1]; // Por defecto busca solo el próximo mes si no se especifica
 
-        // Buscar vuelos para cada mes y destino
+        // Buscar vuelos para cada mes, origen y destino
         for (const monthsAhead of monthsToSearch) {
             const searchDate = dayjs().add(monthsAhead, 'month').startOf('month');
             const returnDate = searchDate.add(30, 'day');
 
             logger.info(`Buscando vuelos para el mes de ${searchDate.format('MMMM YYYY')}`);
 
-            // Formatear fechas para la API
-            const formatDate = (date) => {
-                return date.format('YYYYMMDD');
-            };
+            const formatDate = (date) => date.format('YYYYMMDD');
 
-            // Buscar vuelos para cada destino en este mes
-            for (const destination of config.search.destinations) {
-                try {
-                    logger.info(`Buscando vuelos de ${config.search.origin} a ${destination} para ${searchDate.format('MMMM YYYY')}`);
-                    
-                    // Construir los parámetros de búsqueda
-                    const searchParams = new URLSearchParams({
-                        adt: '2',  // Adultos
-                        inf: '0',  // Infantes
-                        chd: '0',  // Niños
-                        flexDates: 'true',
-                        cabinClass: 'Economy',
-                        flightType: process.env.ONLY_DESTINATIONS ? 'ONE_WAY' : 'ROUND_TRIP'
-                    });
+            for (const origin of config.search.origins) {
+                for (const destination of config.search.destinations) {
+                    if (origin === destination) continue; // Evitar buscar vuelos al mismo aeropuerto
+                    try {
+                        logger.info(`Buscando vuelos de ${origin} a ${destination} para ${searchDate.format('MMMM YYYY')}`);
 
-                    // Agregar los legs como parámetros separados
-                    searchParams.append('leg', `${config.search.origin}-${destination}-${formatDate(searchDate)}`);
-                    if (!process.env.ONLY_DESTINATIONS) {
-                        searchParams.append('leg', `${destination}-${config.search.origin}-${formatDate(returnDate)}`);
-                    }
+                        const searchParams = new URLSearchParams({
+                            adt: '2',
+                            inf: '0',
+                            chd: '0',
+                            flexDates: 'true',
+                            cabinClass: 'Economy',
+                            flightType: process.env.ONLY_DESTINATIONS ? 'ONE_WAY' : 'ROUND_TRIP'
+                        });
 
-                    const response = await this.api.get(`/flights/offers?${searchParams.toString()}`);
-                    logger.debug('Payload:', `/flights/offers?${searchParams.toString()}`);
+                        searchParams.append('leg', `${origin}-${destination}-${formatDate(searchDate)}`);
+                        if (!process.env.ONLY_DESTINATIONS) {
+                            searchParams.append('leg', `${destination}-${origin}-${formatDate(returnDate)}`);
+                        }
 
-                    if (!response.data || !response.data.calendarOffers) {
-                        logger.warn(`No se encontraron ofertas para ${config.search.origin}-${destination} en ${searchDate.format('MMMM YYYY')}`);
-                        continue;
-                    }
+                        const response = await this.api.get(`/flights/offers?${searchParams.toString()}`);
+                        logger.debug('Payload:', `/flights/offers?${searchParams.toString()}`);
 
-                    // Procesar vuelos de ida
-                    const outboundFlights = this.processFlights(
-                        response.data.calendarOffers[0],
-                        'outbound',
-                        config.search.origin,
-                        destination
-                    );
+                        if (!response.data || !response.data.calendarOffers) {
+                            logger.warn(`No se encontraron ofertas para ${origin}-${destination} en ${searchDate.format('MMMM YYYY')}`);
+                            continue;
+                        }
 
-                    // Procesar vuelos de vuelta
-                    const returnFlights = this.processFlights(
-                        response.data.calendarOffers[1],
-                        'return',
-                        destination,
-                        config.search.origin
-                    );
+                        // Procesar vuelos de ida
+                        const outboundFlights = this.processFlights(
+                            response.data.calendarOffers[0],
+                            'outbound',
+                            origin,
+                            destination
+                        );
 
-                    // Agregar los vuelos encontrados al array general
-                    allFlights.push(...outboundFlights, ...returnFlights);
+                        // Procesar vuelos de vuelta
+                        const returnFlights = this.processFlights(
+                            response.data.calendarOffers[1],
+                            'return',
+                            destination,
+                            origin
+                        );
 
-                } catch (error) {
-                    logger.error(`Error buscando vuelos a ${destination} para ${searchDate.format('MMMM YYYY')}:`, error.message);
-                    if (error.response) {
-                        logger.error('Detalles del error:', error.response.data);
+                        allFlights.push(...outboundFlights, ...returnFlights);
+
+                    } catch (error) {
+                        logger.error(`Error buscando vuelos de ${origin} a ${destination} para ${searchDate.format('MMMM YYYY')}:`, error.message);
+                        if (error.response) {
+                            logger.error('Detalles del error:', error.response.data);
+                        }
                     }
                 }
             }
@@ -198,4 +194,4 @@ ${availabilityText}
     }
 }
 
-module.exports = FlightScraper; 
+module.exports = FlightScraper;

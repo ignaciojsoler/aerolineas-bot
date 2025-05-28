@@ -11,7 +11,7 @@ const config = {
         maxPrice: parseInt(process.env.MAX_PRICE || '70000'),
     },
     search: {
-        origin: process.env.ORIGIN || 'BUE',
+        origins: (process.env.ORIGIN || 'BUE').split(','),
         destinations: (process.env.DESTINATIONS || 'MDZ,SLA,BRC,MDQ,RIO').split(','),
         daysToSearch: parseInt(process.env.DAYS_TO_SEARCH || '30'),
         months: (process.env.MONTHS_TO_SEARCH || '1,2,3').split(',').map(m => parseInt(m)), // Por defecto busca los próximos 3 meses
@@ -33,6 +33,9 @@ const validateConfig = () => {
     if (!config.search.destinations || config.search.destinations.length === 0) {
         throw new Error('Debes especificar al menos un destino en la configuración DESTINATIONS');
     }
+    if (!config.search.origins || config.search.origins.length === 0) {
+        throw new Error('Debes especificar al menos un origen en la configuración ORIGIN');
+    }
     if (!config.search.months || config.search.months.length === 0) {
         throw new Error('Debes especificar al menos un mes en la configuración MONTHS_TO_SEARCH');
     }
@@ -40,4 +43,8 @@ const validateConfig = () => {
 
 validateConfig();
 
-module.exports = config; 
+module.exports = config;
+
+const funcion = () => {
+    console.log('Esta es una función de ejemplo');
+}
