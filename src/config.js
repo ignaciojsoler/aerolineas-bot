@@ -17,7 +17,6 @@ const config = {
         months: (process.env.MONTHS_TO_SEARCH || '1,2,3').split(',').map(m => parseInt(m)), // Por defecto busca los próximos 3 meses
     },
     api: {
-        authToken: process.env.AEROLINEAS_AUTH_TOKEN || '',
         baseUrl: 'https://api.aerolineas.com.ar/v1'
     }
 };
@@ -26,9 +25,6 @@ const config = {
 const validateConfig = () => {
     if (!config.email.user || !config.email.pass || !config.email.to) {
         throw new Error('Faltan configuraciones de email. Por favor, configura EMAIL_USER, EMAIL_PASS y EMAIL_TO en el archivo .env');
-    }
-    if (!config.api.authToken) {
-        logger.warn('No se encontró token de autorización de Aerolíneas. Algunas búsquedas podrían fallar.');
     }
     if (!config.search.destinations || config.search.destinations.length === 0) {
         throw new Error('Debes especificar al menos un destino en la configuración DESTINATIONS');

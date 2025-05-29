@@ -15,15 +15,63 @@ class FlightScraper {
         this.api = axios.create({
             baseURL: config.api.baseUrl,
             headers: {
-                'Authorization': `Bearer ${config.api.authToken}`,
                 'Content-Type': 'application/json',
                 'Accept': 'application/json',
                 'x-channel-id': 'WEB_AR'
             }
         });
+        this.token = null;
+        this.tokenExpiry = null;
+    }
+
+    async getAccessToken() {
+        try {
+            // If we have a valid token, return it
+            if (this.token && this.tokenExpiry && dayjs().isBefore(this.tokenExpiry)) {
+                return this.token;
+            }
+
+            logger.info('Fetching new access token from Aerolineas website...');
+            const response = await axios.get('https://www.aerolineas.com.ar/');
+            const html = response.data;
+
+            // Extract token using regex
+            const tokenMatch = html.match(/window\.__ACCESS_TOKEN__\s*=\s*"([^"]+)"/);
+            if (!tokenMatch || !tokenMatch[1]) {
+                throw new Error('Could not find access token in response');
+            }
+
+            const token = tokenMatch[1];
+            
+            // Decode the JWT token to get expiration
+            const tokenParts = token.split('.');
+            if (tokenParts.length !== 3) {
+                throw new Error('Invalid token format');
+            }
+
+            const payload = JSON.parse(Buffer.from(tokenParts[1], 'base64').toString());
+            this.tokenExpiry = dayjs.unix(payload.exp);
+            this.token = token;
+
+            // Update the axios instance with the new token
+            this.api.defaults.headers['Authorization'] = `Bearer ${token}`;
+            
+            logger.info('Successfully fetched new access token');
+            return token;
+        } catch (error) {
+            logger.error('Error fetching access token:', error.message);
+            throw error;
+        }
+    }
+
+    async ensureValidToken() {
+        await this.getAccessToken();
     }
 
     async searchFlights() {
+        // Ensure we have a valid token before searching
+        await this.ensureValidToken();
+        
         const allFlights = [];
         const monthsToSearch = config.search.months || [1]; // Por defecto busca solo el próximo mes si no se especifica
 

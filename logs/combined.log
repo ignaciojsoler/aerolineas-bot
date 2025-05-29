@@ -13285,3 +13285,53 @@
 {"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-15 | 15:15 | $1214811 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
 {"level":"info","message":"Vuelo encontrado: BUE-MIA | 2026-01-16 | 08:00 | $1610728 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
 {"level":"info","message":"No se encontraron vuelos por debajo del precio máximo configurado","service":"aerolineas-bot","timestamp":"2025-05-28 00:52:41"}
+{"level":"info","message":"Programando búsqueda de vuelos cada */30 * * * *","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:16"}
+{"level":"info","message":"Iniciando búsqueda de vuelos...","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:16"}
+{"level":"info","message":"Fetching new access token from Aerolineas website...","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:16"}
+{"level":"info","message":"Successfully fetched new access token","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:18"}
+{"level":"info","message":"Buscando vuelos para el mes de June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:18"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:18"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-01 | 08:50 | $272757 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-03 | 08:35 | $716335 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-04 | 10:40 | $196014 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-05 | 15:05 | $460517 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-06 | 14:30 | $402247 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-07 | 11:35 | $146451 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-08 | 08:50 | $333015 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-10 | 08:25 | $272757 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-11 | 10:40 | $277512 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-12 | 08:20 | $402247 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-13 | 06:20 | $353136 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-14 | 11:35 | $277512 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-15 | 08:50 | $338893 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-16 | 08:15 | $716335 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-17 | 08:25 | $167695 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-18 | 10:40 | $124322 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-19 | 15:05 | $238055 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-20 | 06:20 | $305297 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-21 | 11:35 | $107917 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-22 | 08:50 | $238055 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-23 | 08:15 | $716335 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-24 | 08:25 | $294328 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-25 | 10:40 | $124322 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-26 | 15:05 | $206622 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-27 | 14:30 | $362547 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-06-28 | 11:35 | $124322 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Buscando vuelos para el mes de July 2025","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para July 2025","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:20"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-01 | 13:05 | $160006 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-02 | 10:30 | $103147 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-03 | 08:20 | $169456 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-04 | 09:40 | $194523 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-05 | 11:45 | $252630 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-07 | 09:00 | $308574 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-08 | 13:05 | $194523 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-09 | 09:00 | $225649 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-10 | 15:10 | $169456 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-11 | 09:40 | $192251 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-12 | 09:45 | $237165 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-13 | 14:15 | $475073 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-14 | 09:00 | $206010 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-15 | 13:05 | $217165 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-16 | 10:30 | $159137 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"No se encontraron vuelos por debajo del precio máximo configurado","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
