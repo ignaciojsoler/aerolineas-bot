@@ -160,8 +160,8 @@ class FlightScraper {
                 const departureTime = flight.departure.split('T')[1].substring(0, 5);
                 const flightNumber = flight.flightNumber;
                 const date = flight.departure.split('T')[0];
-                const duration = flight.duration;
-                const stops = flight.stopAirports.length;
+                const duration = offer.leg.totalDuration;
+                const stops = offer.leg.stops;
                 const airline = flight.airline;
                 const seatsAvailable = offerDetails.seatAvailability.seats;
                 const lowAvailability = offerDetails.seatAvailability.lowAvailability;
@@ -224,10 +224,17 @@ class FlightScraper {
             }).format(price);
         };
 
+        const formatDuration = (duration) => {
+            const hours = Math.floor(duration / 60);
+            const minutes = duration % 60;
+            return `${hours}h ${minutes}m`;
+        };
+
         const typeText = flight.type === 'outbound' ? 'IDA' : 'VUELTA';
         const stopsText = flight.stops === 0 ? 'DIRECTO' : `${flight.stops} ESCALA${flight.stops > 1 ? 'S' : ''}`;
         const availabilityText = flight.lowAvailability ? '⚠️ ÚLTIMAS PLAZAS' : '✅ DISPONIBLE';
         const cabinClassText = flight.cabinClass === 'Economy' ? 'Económica' : flight.cabinClass;
+        const durationText = formatDuration(flight.duration);
         console.log('test: ', formatDateSimple(flight.date).toString());
         return `
 🛫 VUELO DE ${typeText} - ${flight.route}
@@ -236,6 +243,7 @@ class FlightScraper {
 💰 ${formatPrice(flight.totalPrice)}
 ✈️ ${flight.airline} - ${stopsText}
 💺 ${flight.seatsAvailable} asientos disponibles
+🕒 ${durationText}
 🎫 Clase: ${cabinClassText} (${flight.fareBasis})
 ${availabilityText}
 -------------------`;

@@ -13335,3 +13335,705 @@
 {"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-15 | 13:05 | $217165 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
 {"level":"info","message":"Vuelo encontrado: ROS-MDZ | 2025-07-16 | 10:30 | $159137 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
 {"level":"info","message":"No se encontraron vuelos por debajo del precio máximo configurado","service":"aerolineas-bot","timestamp":"2025-05-29 16:22:22"}
+{"level":"info","message":"Programando búsqueda de vuelos cada */1440 * * * *","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:25"}
+{"level":"info","message":"Iniciando búsqueda de vuelos...","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:25"}
+{"level":"info","message":"Fetching new access token from Aerolineas website...","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:25"}
+{"level":"info","message":"Successfully fetched new access token","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:27"}
+{"level":"info","message":"Buscando vuelos para el mes de June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:27"}
+{"level":"info","message":"Buscando vuelos de ROS a SLA para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:27"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-01 | 22:20 | $314948 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-02 | 20:05 | $314948 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-03 | 14:30 | $133976 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-04 | 21:00 | $243780 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-05 | 19:50 | $377371 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-06 | 06:00 | $233669 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-07 | 08:35 | $159677 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-08 | 22:20 | $178528 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-09 | 20:05 | $314948 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-10 | 14:30 | $115093 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-11 | 21:00 | $261185 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-12 | 08:20 | $377371 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-13 | 06:20 | $393423 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-14 | 20:05 | $393423 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-15 | 21:20 | $199624 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-16 | 20:05 | $186080 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-17 | 20:35 | $172765 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-18 | 08:15 | $205388 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-19 | 19:50 | $228252 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-20 | 06:20 | $168418 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-21 | 08:35 | $159677 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-22 | 22:20 | $195277 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-23 | 20:05 | $178528 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-24 | 14:30 | $159677 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-25 | 21:00 | $153764 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-26 | 19:50 | $167079 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-27 | 19:25 | $86537 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-28 | 09:15 | $133976 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Buscando vuelos de ROS a BRC para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:29"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-01 | 08:50 | $748279 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-03 | 13:10 | $748279 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-05 | 15:05 | $474363 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-06 | 06:00 | $456526 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-07 | 13:20 | $467127 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-08 | 08:50 | $474363 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-10 | 13:10 | $474363 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-11 | 08:15 | $474363 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-12 | 08:20 | $416657 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-13 | 14:30 | $748279 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-14 | 13:20 | $553476 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-15 | 08:50 | $450709 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-16 | 08:15 | $748279 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-17 | 13:10 | $450709 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-18 | 08:15 | $388014 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-19 | 08:20 | $553476 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-20 | 14:30 | $450709 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-21 | 13:20 | $373921 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-22 | 08:50 | $388014 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-24 | 13:10 | $374133 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-25 | 08:15 | $337874 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-26 | 15:05 | $337874 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-27 | 14:30 | $474363 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-28 | 16:45 | $312133 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Buscando vuelos de ROS a MDQ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:31"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-01 | 21:20 | $287001 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-02 | 20:05 | $274641 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-03 | 20:35 | $160637 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-04 | 21:00 | $143232 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-05 | 19:50 | $390986 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-06 | 06:00 | $184997 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-07 | 21:15 | $189344 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-08 | 22:20 | $143232 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-09 | 20:05 | $265296 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-10 | 20:35 | $372653 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-11 | 21:00 | $321714 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-12 | 19:50 | $172117 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-13 | 06:20 | $179580 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-14 | 20:05 | $139900 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-15 | 21:20 | $94953 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-16 | 20:05 | $141860 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-17 | 20:35 | $137469 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-18 | 21:00 | $149664 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-19 | 15:05 | $179669 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-20 | 19:25 | $149664 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-21 | 21:15 | $83815 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-22 | 22:20 | $145316 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-23 | 20:05 | $355575 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-24 | 20:35 | $172117 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-25 | 21:00 | $260801 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-26 | 19:50 | $179669 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-27 | 19:25 | $166353 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-28 | 16:45 | $178207 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Buscando vuelos de ROS a RIO para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:33"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-01 | 21:20 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-02 | 20:05 | $343889 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-03 | 20:35 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-04 | 21:00 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-05 | 19:50 | $343889 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-06 | 06:00 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-07 | 21:15 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-08 | 08:50 | $327792 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-09 | 20:05 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-10 | 13:10 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-11 | 08:15 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-12 | 15:05 | $496816 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-13 | 06:20 | $434035 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-14 | 21:15 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-15 | 21:20 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-16 | 20:05 | $303646 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-17 | 08:25 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-18 | 08:15 | $303646 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-19 | 19:50 | $385743 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-20 | 14:30 | $359987 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-21 | 13:20 | $351938 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-22 | 22:20 | $376084 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-23 | 20:05 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-24 | 20:35 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-25 | 21:00 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-26 | 19:50 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-27 | 19:25 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-28 | 16:45 | $303646 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Buscando vuelos de ROS a FTE para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:35"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-01 | 22:20 | $412386 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-03 | 20:35 | $294763 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-04 | 21:00 | $277358 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-05 | 19:50 | $529522 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-06 | 19:25 | $310115 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-08 | 22:20 | $277358 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-10 | 20:35 | $392982 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-11 | 21:00 | $460250 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-12 | 19:50 | $375905 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-13 | 06:20 | $518218 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-15 | 21:20 | $271595 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-16 | 08:15 | $837403 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-17 | 20:35 | $369936 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-18 | 21:00 | $369936 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-19 | 19:50 | $359319 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-20 | 19:25 | $232266 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-21 | 21:15 | $260457 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-22 | 22:20 | $267248 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-24 | 20:35 | $375905 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-25 | 21:00 | $271595 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-26 | 19:50 | $245581 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-27 | 19:25 | $232266 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Buscando vuelos de ROS a JUJ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:37"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-01 | 21:20 | $522597 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-02 | 20:05 | $454187 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-03 | 20:35 | $334280 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-04 | 21:00 | $232139 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-05 | 19:50 | $365730 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-06 | 06:00 | $222028 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-07 | 21:15 | $226375 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-08 | 22:20 | $436248 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-09 | 20:05 | $454187 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-10 | 08:25 | $365730 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-11 | 21:00 | $249543 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-12 | 19:50 | $317203 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-13 | 06:20 | $300616 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-14 | 20:05 | $300616 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-15 | 22:20 | $226375 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-16 | 20:05 | $324768 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-17 | 08:25 | $209383 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-18 | 21:00 | $361870 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-19 | 19:50 | $300616 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-20 | 19:25 | $80815 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-21 | 21:15 | $184931 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-22 | 22:20 | $191721 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-23 | 20:05 | $201832 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-24 | 20:35 | $201832 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-25 | 21:00 | $196068 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-26 | 19:50 | $209383 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-27 | 06:20 | $186304 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-28 | 20:05 | $79456 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Buscando vuelos de ROS a NQN para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-01 | 19:10 | $155387 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-03 | 19:25 | $130419 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-05 | 15:05 | $715305 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-06 | 06:00 | $87860 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-07 | 13:20 | $442649 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-08 | 08:50 | $528998 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-10 | 08:25 | $451995 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-11 | 08:15 | $528998 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-12 | 08:20 | $326227 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-13 | 14:30 | $715305 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-14 | 13:20 | $528998 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-15 | 19:10 | $130419 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-16 | 08:15 | $715305 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-17 | 19:25 | $112087 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-18 | 08:15 | $169874 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-19 | 15:05 | $161325 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-20 | 14:30 | $280502 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-21 | 13:20 | $428556 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-22 | 19:10 | $209953 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-24 | 13:10 | $356009 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-25 | 08:15 | $177426 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-26 | 15:05 | $161325 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-27 | 14:30 | $356009 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-28 | 13:20 | $351553 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Buscando vuelos de ROS a IGR para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-01 | 16:20 | $219444 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-02 | 20:05 | $368923 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-03 | 20:35 | $253731 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-04 | 21:00 | $236326 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-05 | 10:05 | $163323 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-06 | 06:00 | $226216 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-07 | 21:15 | $230563 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-08 | 16:20 | $118408 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-09 | 20:05 | $335547 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-10 | 20:35 | $218287 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-11 | 21:00 | $253731 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-12 | 10:05 | $219444 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-13 | 06:20 | $375161 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-14 | 21:15 | $230563 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-15 | 16:20 | $163323 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-16 | 20:05 | $243878 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-17 | 08:25 | $183473 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-18 | 08:15 | $236326 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-19 | 10:05 | $317488 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-20 | 19:25 | $195119 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-21 | 21:15 | $159021 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-22 | 16:20 | $61010 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-23 | 20:05 | $236326 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-24 | 20:35 | $175922 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-25 | 21:00 | $170158 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-26 | 10:05 | $163323 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-27 | 06:20 | $185355 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-28 | 20:05 | $141268 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Buscando vuelos de ROS a PMY para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-01 | 21:20 | $332368 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-02 | 20:05 | $399022 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-03 | 08:35 | $704412 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-05 | 08:20 | $704412 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-06 | 19:25 | $360887 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-07 | 21:15 | $428078 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-08 | 22:20 | $148407 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-09 | 20:05 | $704412 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-10 | 20:35 | $165812 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-12 | 08:20 | $520395 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-13 | 19:25 | $463044 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-14 | 20:05 | $182365 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-15 | 22:20 | $170196 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-16 | 20:05 | $441612 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-17 | 08:25 | $183511 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-18 | 21:00 | $170196 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-19 | 08:20 | $360887 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-20 | 19:25 | $222526 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-21 | 21:15 | $294498 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-22 | 22:20 | $165848 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-23 | 20:05 | $312673 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-24 | 20:35 | $228290 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-25 | 21:00 | $222526 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-26 | 08:20 | $704412 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-27 | 19:25 | $704412 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-28 | 21:15 | $212762 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Buscando vuelos de ROS a LUQ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-01 | 08:50 | $688776 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-03 | 08:35 | $688776 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-05 | 15:05 | $183447 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-06 | 14:30 | $351378 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-08 | 08:50 | $256476 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-10 | 08:25 | $256476 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-11 | 08:15 | $214468 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-12 | 08:20 | $256476 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-13 | 14:30 | $688776 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-15 | 08:50 | $183447 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-16 | 08:15 | $688776 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-17 | 08:25 | $160417 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-18 | 08:15 | $149081 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-19 | 15:05 | $193300 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-20 | 14:30 | $183447 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-22 | 08:50 | $183447 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-24 | 08:25 | $214468 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-25 | 08:15 | $138523 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-26 | 15:05 | $156633 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-27 | 14:30 | $214468 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Buscando vuelos de ROS a TUC para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-01 | 21:20 | $268527 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-02 | 20:05 | $379481 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-03 | 20:35 | $170283 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-04 | 21:00 | $152878 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-05 | 19:50 | $276625 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-06 | 06:00 | $203389 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-07 | 21:15 | $120206 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-08 | 22:20 | $213499 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-09 | 20:05 | $346096 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-10 | 20:35 | $230904 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-11 | 21:00 | $230904 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-12 | 19:50 | $293132 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-13 | 19:25 | $243771 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-14 | 20:05 | $197972 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-15 | 21:20 | $100814 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-16 | 20:05 | $142501 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-17 | 20:35 | $207736 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-18 | 21:00 | $161331 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-19 | 19:50 | $171062 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-20 | 06:20 | $176479 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-21 | 21:15 | $274957 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-22 | 22:20 | $282532 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-23 | 20:05 | $125970 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-24 | 20:35 | $186589 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-25 | 21:00 | $100814 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-26 | 19:50 | $194141 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-27 | 19:25 | $93091 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-28 | 20:05 | $89676 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Buscando vuelos de ROS a CPC para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-01 | 22:20 | $412606 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-03 | 08:35 | $748279 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-06 | 06:00 | $315657 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-08 | 22:20 | $202322 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-12 | 08:20 | $369346 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-13 | 06:20 | $368898 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-15 | 22:20 | $196559 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-16 | 08:15 | $748279 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-17 | 08:25 | $209874 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-18 | 08:15 | $326257 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-19 | 08:20 | $369346 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-20 | 06:20 | $315657 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-22 | 22:20 | $168045 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-24 | 08:25 | $313779 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-25 | 08:15 | $209874 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-26 | 08:20 | $388951 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-27 | 06:20 | $162629 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Buscando vuelos de ROS a USH para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-01 | 08:50 | $894417 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-03 | 13:10 | $894417 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-05 | 08:20 | $894417 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-06 | 06:00 | $569383 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-08 | 08:50 | $666332 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-10 | 13:10 | $666332 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-11 | 08:15 | $555602 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-12 | 08:20 | $555602 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-13 | 14:30 | $894417 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-15 | 08:50 | $894417 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-16 | 08:15 | $894417 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-17 | 13:10 | $642678 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-18 | 08:15 | $579983 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-19 | 08:20 | $555602 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-20 | 14:30 | $531948 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-22 | 08:50 | $579983 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-24 | 13:10 | $666332 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-25 | 08:15 | $397483 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-26 | 08:20 | $642678 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-27 | 14:30 | $666332 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Buscando vuelos de ROS a VLG para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Se encontraron 9 vuelos por debajo de $100000","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:53"}
+{"level":"info","message":"Notificación enviada con 9 vuelos encontrados","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:55"}
+{"level":"info","message":"- ROS-IGR | $61010 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:55"}
+{"level":"info","message":"- ROS-JUJ | $79456 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:55"}
+{"level":"info","message":"- ROS-JUJ | $80815 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:55"}
+{"level":"info","message":"- ROS-MDQ | $83815 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:55"}
+{"level":"info","message":"- ROS-SLA | $86537 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:55"}
+{"level":"info","message":"- ROS-NQN | $87860 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:55"}
+{"level":"info","message":"- ROS-TUC | $89676 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:55"}
+{"level":"info","message":"- ROS-TUC | $93091 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:55"}
+{"level":"info","message":"- ROS-MDQ | $94953 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:11:55"}
+{"level":"info","message":"Programando búsqueda de vuelos cada */1440 * * * *","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:38"}
+{"level":"info","message":"Iniciando búsqueda de vuelos...","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:38"}
+{"level":"info","message":"Fetching new access token from Aerolineas website...","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:38"}
+{"level":"info","message":"Successfully fetched new access token","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:39"}
+{"level":"info","message":"Buscando vuelos para el mes de June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:39"}
+{"level":"info","message":"Buscando vuelos de ROS a SLA para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:39"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-01 | 22:20 | $314948 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-02 | 20:05 | $314948 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-03 | 14:30 | $133976 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-04 | 21:00 | $243780 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-05 | 19:50 | $377371 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-06 | 06:00 | $233669 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-07 | 08:35 | $159677 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-08 | 22:20 | $178528 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-09 | 20:05 | $314948 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-10 | 14:30 | $115093 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-11 | 21:00 | $261185 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-12 | 08:20 | $377371 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-13 | 06:20 | $393423 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-14 | 20:05 | $393423 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-15 | 21:20 | $199624 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-16 | 20:05 | $186080 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-17 | 20:35 | $172765 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-18 | 08:15 | $205388 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-19 | 19:50 | $228252 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-20 | 06:20 | $168418 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-21 | 08:35 | $159677 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-22 | 22:20 | $195277 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-23 | 20:05 | $178528 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-24 | 14:30 | $159677 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-25 | 21:00 | $153764 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-26 | 19:50 | $167079 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-27 | 19:25 | $86537 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-SLA | 2025-06-28 | 09:15 | $133976 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Buscando vuelos de ROS a BRC para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:41"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-01 | 08:50 | $748279 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-03 | 13:10 | $748279 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-05 | 15:05 | $474363 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-06 | 06:00 | $456526 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-07 | 13:20 | $467127 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-08 | 08:50 | $474363 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-10 | 13:10 | $474363 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-11 | 08:15 | $474363 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-12 | 08:20 | $416657 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-13 | 14:30 | $748279 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-14 | 13:20 | $553476 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-15 | 08:50 | $450709 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-16 | 08:15 | $748279 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-17 | 13:10 | $450709 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-18 | 08:15 | $388014 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-19 | 08:20 | $553476 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-20 | 14:30 | $450709 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-21 | 13:20 | $373921 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-22 | 08:50 | $388014 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-24 | 13:10 | $374133 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-25 | 08:15 | $337874 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-26 | 15:05 | $337874 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-27 | 14:30 | $474363 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-BRC | 2025-06-28 | 16:45 | $312133 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Buscando vuelos de ROS a MDQ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:43"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-01 | 21:20 | $287001 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-02 | 20:05 | $274641 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-03 | 20:35 | $160637 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-04 | 21:00 | $143232 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-05 | 19:50 | $390986 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-06 | 06:00 | $184997 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-07 | 21:15 | $189344 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-08 | 22:20 | $143232 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-09 | 20:05 | $265296 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-10 | 20:35 | $372653 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-11 | 21:00 | $321714 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-12 | 19:50 | $172117 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-13 | 06:20 | $179580 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-14 | 20:05 | $139900 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-15 | 21:20 | $94953 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-16 | 20:05 | $141860 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-17 | 20:35 | $137469 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-18 | 21:00 | $149664 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-19 | 15:05 | $179669 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-20 | 19:25 | $149664 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-21 | 21:15 | $83815 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-22 | 22:20 | $145316 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-23 | 20:05 | $355575 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-24 | 20:35 | $172117 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-25 | 21:00 | $260801 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-26 | 19:50 | $179669 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-27 | 19:25 | $166353 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-MDQ | 2025-06-28 | 16:45 | $178207 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Buscando vuelos de ROS a RIO para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:45"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-01 | 21:20 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-02 | 20:05 | $343889 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-03 | 20:35 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-04 | 21:00 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-05 | 19:50 | $343889 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-06 | 06:00 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-07 | 21:15 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-08 | 08:50 | $327792 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-09 | 20:05 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-10 | 13:10 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-11 | 08:15 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-12 | 15:05 | $496816 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-13 | 06:20 | $434035 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-14 | 21:15 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-15 | 21:20 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-16 | 20:05 | $303646 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-17 | 08:25 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-18 | 08:15 | $303646 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-19 | 19:50 | $385743 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-20 | 14:30 | $359987 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-21 | 13:20 | $351938 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-22 | 22:20 | $376084 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-23 | 20:05 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-24 | 20:35 | $343889 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-25 | 21:00 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-26 | 19:50 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-27 | 19:25 | $327792 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-RIO | 2025-06-28 | 16:45 | $303646 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Buscando vuelos de ROS a FTE para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:47"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-01 | 22:20 | $412386 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-03 | 20:35 | $294763 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-04 | 21:00 | $277358 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-05 | 19:50 | $529522 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-06 | 19:25 | $310115 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-08 | 22:20 | $277358 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-10 | 20:35 | $392982 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-11 | 21:00 | $460250 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-12 | 19:50 | $375905 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-13 | 06:20 | $518218 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-15 | 21:20 | $271595 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-16 | 08:15 | $837403 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-17 | 20:35 | $369936 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-18 | 21:00 | $369936 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-19 | 19:50 | $359319 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-20 | 19:25 | $232266 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-21 | 21:15 | $260457 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-22 | 22:20 | $267248 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-24 | 20:35 | $375905 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-25 | 21:00 | $271595 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-26 | 19:50 | $245581 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-FTE | 2025-06-27 | 19:25 | $232266 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Buscando vuelos de ROS a JUJ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:49"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-01 | 21:20 | $522597 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-02 | 20:05 | $454187 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-03 | 20:35 | $334280 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-04 | 21:00 | $232139 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-05 | 19:50 | $365730 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-06 | 06:00 | $222028 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-07 | 21:15 | $226375 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-08 | 22:20 | $436248 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-09 | 20:05 | $454187 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-10 | 08:25 | $365730 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-11 | 21:00 | $249543 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-12 | 19:50 | $317203 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-13 | 06:20 | $300616 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-14 | 20:05 | $300616 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-15 | 22:20 | $226375 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-16 | 20:05 | $324768 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-17 | 08:25 | $209383 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-18 | 21:00 | $361870 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-19 | 19:50 | $300616 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-20 | 19:25 | $80815 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-21 | 21:15 | $184931 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-22 | 22:20 | $191721 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-23 | 20:05 | $201832 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-24 | 20:35 | $201832 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-25 | 21:00 | $196068 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-26 | 19:50 | $209383 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-27 | 06:20 | $186304 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-JUJ | 2025-06-28 | 20:05 | $83509 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Buscando vuelos de ROS a NQN para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:51"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-01 | 19:10 | $155387 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-03 | 19:25 | $130419 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-05 | 15:05 | $715305 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-06 | 06:00 | $87860 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-07 | 13:20 | $442649 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-08 | 08:50 | $528998 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-10 | 08:25 | $451995 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-11 | 08:15 | $528998 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-12 | 08:20 | $326227 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-13 | 14:30 | $715305 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-14 | 13:20 | $528998 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-15 | 19:10 | $130419 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-16 | 08:15 | $715305 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-17 | 19:25 | $112087 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-18 | 08:15 | $169874 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-19 | 15:05 | $161325 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-20 | 14:30 | $280502 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-21 | 13:20 | $428556 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-22 | 19:10 | $209953 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-24 | 13:10 | $356009 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-25 | 08:15 | $177426 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-26 | 15:05 | $161325 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-27 | 14:30 | $356009 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-NQN | 2025-06-28 | 13:20 | $351553 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Buscando vuelos de ROS a IGR para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:53"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-01 | 16:20 | $219444 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-02 | 20:05 | $368923 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-03 | 20:35 | $253731 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-04 | 21:00 | $236326 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-05 | 10:05 | $163323 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-06 | 06:00 | $226216 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-07 | 21:15 | $230563 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-08 | 16:20 | $118408 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-09 | 20:05 | $335547 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-10 | 20:35 | $218287 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-11 | 21:00 | $253731 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-12 | 10:05 | $219444 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-13 | 06:20 | $375161 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-14 | 20:05 | $220799 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-15 | 16:20 | $163323 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-16 | 20:05 | $243878 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-17 | 08:25 | $183473 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-18 | 08:15 | $236326 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-19 | 10:05 | $317488 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-20 | 19:25 | $195119 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-21 | 21:15 | $159021 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-22 | 16:20 | $61010 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-23 | 20:05 | $236326 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-24 | 20:35 | $175922 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-25 | 21:00 | $170158 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-26 | 10:05 | $163323 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-27 | 06:20 | $185355 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-IGR | 2025-06-28 | 20:05 | $141268 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Buscando vuelos de ROS a PMY para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:55"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-01 | 21:20 | $332368 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-02 | 20:05 | $399022 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-03 | 08:35 | $704412 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-05 | 08:20 | $704412 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-06 | 19:25 | $360887 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-07 | 21:15 | $428078 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-08 | 22:20 | $148407 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-09 | 20:05 | $704412 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-10 | 20:35 | $165812 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-12 | 08:20 | $520395 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-13 | 19:25 | $463044 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-14 | 20:05 | $182365 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-15 | 22:20 | $170196 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-16 | 20:05 | $441612 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-17 | 08:25 | $183511 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-18 | 21:00 | $170196 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-19 | 08:20 | $360887 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-20 | 19:25 | $222526 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-21 | 21:15 | $294498 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-22 | 22:20 | $165848 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-23 | 20:05 | $312673 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-24 | 20:35 | $228290 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-25 | 21:00 | $222526 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-26 | 08:20 | $704412 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-27 | 19:25 | $704412 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-PMY | 2025-06-28 | 21:15 | $212762 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Buscando vuelos de ROS a LUQ para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:57"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-01 | 08:50 | $688776 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-03 | 08:35 | $688776 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-05 | 15:05 | $183447 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-06 | 14:30 | $351378 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-08 | 08:50 | $256476 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-10 | 08:25 | $256476 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-11 | 08:15 | $214468 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-12 | 08:20 | $256476 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-13 | 14:30 | $688776 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-15 | 08:50 | $183447 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-16 | 08:15 | $688776 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-17 | 08:25 | $160417 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-18 | 08:15 | $149081 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-19 | 15:05 | $193300 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-20 | 14:30 | $183447 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-22 | 08:50 | $183447 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-24 | 08:25 | $214468 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-25 | 08:15 | $138523 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-26 | 15:05 | $156633 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-LUQ | 2025-06-27 | 14:30 | $214468 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Buscando vuelos de ROS a TUC para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:24:59"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-01 | 21:20 | $268527 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-02 | 20:05 | $379481 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-03 | 20:35 | $170283 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-04 | 21:00 | $152878 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-05 | 19:50 | $276625 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-06 | 06:00 | $203389 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-07 | 21:15 | $120206 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-08 | 22:20 | $213499 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-09 | 20:05 | $346096 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-10 | 20:35 | $230904 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-11 | 21:00 | $230904 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-12 | 19:50 | $293132 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-13 | 19:25 | $243771 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-14 | 20:05 | $197972 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-15 | 21:20 | $100814 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-16 | 20:05 | $142501 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-17 | 20:35 | $207736 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-18 | 21:00 | $161331 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-19 | 19:50 | $171062 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-20 | 06:20 | $176479 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-21 | 21:15 | $274957 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-22 | 22:20 | $282532 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-23 | 20:05 | $125970 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-24 | 20:35 | $186589 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-25 | 21:00 | $100814 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-26 | 19:50 | $194141 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-27 | 19:25 | $93091 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-TUC | 2025-06-28 | 20:05 | $89676 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Buscando vuelos de ROS a CPC para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:01"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-01 | 22:20 | $412606 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-03 | 08:35 | $748279 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-06 | 06:00 | $315657 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-08 | 22:20 | $202322 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-12 | 08:20 | $369346 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-13 | 06:20 | $368898 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-15 | 22:20 | $196559 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-16 | 08:15 | $748279 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-17 | 08:25 | $209874 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-18 | 08:15 | $326257 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-19 | 08:20 | $369346 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-20 | 06:20 | $315657 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-22 | 22:20 | $168045 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-24 | 08:25 | $313779 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-25 | 08:15 | $209874 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-26 | 08:20 | $388951 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-CPC | 2025-06-27 | 06:20 | $162629 | 8 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Buscando vuelos de ROS a USH para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:02"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-01 | 08:50 | $894417 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-03 | 13:10 | $894417 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-05 | 08:20 | $894417 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-06 | 06:00 | $569383 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-08 | 08:50 | $666332 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-10 | 13:10 | $894417 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-11 | 08:15 | $555602 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-12 | 08:20 | $555602 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-13 | 14:30 | $894417 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-15 | 08:50 | $894417 | 5 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-16 | 08:15 | $894417 | 4 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-17 | 13:10 | $642678 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-18 | 08:15 | $579983 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-19 | 08:20 | $555602 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-20 | 14:30 | $531948 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-22 | 08:50 | $579983 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-24 | 13:10 | $666332 | 9 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-25 | 08:15 | $397483 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-26 | 08:20 | $642678 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Vuelo encontrado: ROS-USH | 2025-06-27 | 14:30 | $666332 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Buscando vuelos de ROS a VLG para June 2025","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:04"}
+{"level":"info","message":"Se encontraron 9 vuelos por debajo de $100000","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:05"}
+{"level":"info","message":"Notificación enviada con 9 vuelos encontrados","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
+{"level":"info","message":"- ROS-IGR | $61010 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
+{"level":"info","message":"- ROS-JUJ | $80815 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
+{"level":"info","message":"- ROS-JUJ | $83509 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
+{"level":"info","message":"- ROS-MDQ | $83815 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
+{"level":"info","message":"- ROS-SLA | $86537 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
+{"level":"info","message":"- ROS-NQN | $87860 | 7 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
+{"level":"info","message":"- ROS-TUC | $89676 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
+{"level":"info","message":"- ROS-TUC | $93091 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
+{"level":"info","message":"- ROS-MDQ | $94953 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
