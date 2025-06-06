@@ -14,7 +14,7 @@ const config = {
         origins: (process.env.ORIGIN || 'BUE').split(','),
         destinations: (process.env.DESTINATIONS || 'MDZ,SLA,BRC,MDQ,RIO').split(','),
         daysToSearch: parseInt(process.env.DAYS_TO_SEARCH || '30'),
-        months: (process.env.MONTHS_TO_SEARCH || '1,2,3').split(',').map(m => parseInt(m)), // Por defecto busca los próximos 3 meses
+        months: (process.env.MONTHS_TO_SEARCH || '0,1,2,3').split(',').map(m => parseInt(m)), // Por defecto busca el mes actual y los próximos 3 meses
     },
     api: {
         baseUrl: 'https://api.aerolineas.com.ar/v1'

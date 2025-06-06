@@ -77,10 +77,17 @@ class FlightScraper {
 
         // Buscar vuelos para cada mes, origen y destino
         for (const monthsAhead of monthsToSearch) {
-            const searchDate = dayjs().add(monthsAhead, 'month').startOf('month');
+            let searchDate;
+            if (monthsAhead === 0) {
+                // Si es el mes actual, comenzar desde hoy
+                searchDate = dayjs();
+            } else {
+                // Para meses futuros, comenzar desde el primer día del mes
+                searchDate = dayjs().add(monthsAhead, 'month').startOf('month');
+            }
             const returnDate = searchDate.add(30, 'day');
 
-            logger.info(`Buscando vuelos para el mes de ${searchDate.format('MMMM YYYY')}`);
+            logger.info(`Buscando vuelos para el mes de ${searchDate.format('MMMM YYYY')} desde el día ${searchDate.format('DD')}`);
 
             const formatDate = (date) => date.format('YYYYMMDD');
 
