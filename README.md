@@ -1,67 +1,106 @@
-# Aerolíneas Bot
+# Aerolíneas Bot - Buscador de Vuelos
 
-Bot para monitorear y encontrar vuelos baratos en Aerolíneas Argentinas.
+Una aplicación web moderna para buscar vuelos baratos en Aerolíneas Argentinas. Esta aplicación te permite buscar vuelos entre diferentes destinos y encontrar las mejores ofertas.
 
 ## Características
 
-- Búsqueda automática de vuelos en Aerolíneas Argentinas
-- Notificaciones por email cuando se encuentran vuelos baratos
-- Monitoreo periódico configurable
-- Logging de actividades
-- Configuración mediante variables de entorno
+- 🔍 Búsqueda de vuelos en tiempo real
+- 📅 Búsqueda por mes
+- 🎯 Múltiples destinos
+- 💰 Ordenamiento por precio
+- 📱 Interfaz moderna y responsive
+- 🔔 Notificaciones de precios bajos
+
+## Tecnologías
+
+- Next.js 14
+- React 18
+- TypeScript
+- Chakra UI
+- Axios
+- Winston (logging)
 
 ## Requisitos
 
-- Node.js 16 o superior
-- npm o yarn
+- Node.js 18 o superior
+- npm 9 o superior
 
 ## Instalación
 
-1. Clonar el repositorio:
+1. Clona el repositorio:
 ```bash
-git clone https://github.com/tu-usuario/aerolineas-bot.git
+git clone https://github.com/yourusername/aerolineas-bot.git
 cd aerolineas-bot
 ```
 
-2. Instalar dependencias:
+2. Instala las dependencias:
 ```bash
 npm install
 ```
 
-3. Configurar variables de entorno:
-Crear un archivo `.env` en la raíz del proyecto con las siguientes variables:
+3. Crea un archivo `.env` en la raíz del proyecto con las siguientes variables:
 ```env
+# Configuración de email (opcional, para notificaciones)
 EMAIL_USER=tu_email@gmail.com
-EMAIL_PASS=tu_contraseña_de_aplicacion
-EMAIL_TO=email_destino@ejemplo.com
-CHECK_INTERVAL=*/30 * * * *  # Ejemplo: cada 30 minutos
-MAX_PRICE=50000  # Precio máximo en pesos para considerar un vuelo como "barato"
+EMAIL_PASS=tu_contraseña_de_aplicación
+EMAIL_TO=destinatario@email.com
+
+# Configuración de búsqueda
+ORIGIN=BUE
+DESTINATIONS=MDZ,SLA,BRC,MDQ,RIO
+MONTHS_TO_SEARCH=1,2,3
+MAX_PRICE=70000
+CHECK_INTERVAL=*/30 * * * *
 ```
 
-## Uso
+## Desarrollo
 
-Para iniciar el bot en modo desarrollo:
+Para iniciar el servidor de desarrollo:
+
 ```bash
 npm run dev
 ```
 
-Para iniciar el bot en producción:
+La aplicación estará disponible en `http://localhost:3000`
+
+## Producción
+
+Para construir la aplicación para producción:
+
 ```bash
+npm run build
 npm start
 ```
 
-## Configuración
+## Estructura del Proyecto
 
-El bot se puede configurar mediante las siguientes variables de entorno:
+```
+aerolineas-bot/
+├── src/
+│   ├── app/                 # Next.js app directory
+│   │   ├── api/            # API routes
+│   │   └── page.tsx        # Página principal
+│   ├── components/         # Componentes React
+│   ├── hooks/             # Custom hooks
+│   ├── lib/               # Utilidades y lógica de negocio
+│   └── utils/             # Funciones de utilidad
+├── public/                # Archivos estáticos
+├── logs/                 # Logs de la aplicación
+└── package.json
+```
 
-- `EMAIL_USER`: Email del remitente (Gmail)
-- `EMAIL_PASS`: Contraseña de aplicación de Gmail
-- `EMAIL_TO`: Email del destinatario de las notificaciones
-- `CHECK_INTERVAL`: Intervalo de verificación en formato cron
-- `MAX_PRICE`: Precio máximo en pesos para considerar un vuelo como "barato"
+## Contribuir
 
-## Notas
+1. Fork el repositorio
+2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
 
-- Para usar Gmail, necesitas generar una "contraseña de aplicación" en la configuración de seguridad de tu cuenta de Google
-- El bot utiliza Puppeteer para el web scraping, por lo que requiere una conexión estable a internet
-- Se recomienda usar un servidor con Node.js para mantener el bot funcionando 24/7 
+## Licencia
+
+Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
+
+## Disclaimer
+
+Esta aplicación es solo para fines educativos. No está afiliada con Aerolíneas Argentinas y utiliza su API pública. Por favor, usa la aplicación de manera responsable y respeta los términos de servicio de Aerolíneas Argentinas. 

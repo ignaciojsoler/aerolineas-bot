@@ -14037,3 +14037,23 @@
 {"level":"info","message":"- ROS-TUC | $89676 | 2 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
 {"level":"info","message":"- ROS-TUC | $93091 | 3 asientos | ÚLTIMAS PLAZAS","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
 {"level":"info","message":"- ROS-MDQ | $94953 | 6 asientos | DISPONIBLE","service":"aerolineas-bot","timestamp":"2025-05-29 17:25:08"}
+{"level":"info","message":"Fetching new access token from Aerolineas website...","service":"aerolineas-bot","timestamp":"2025-06-08 18:33:18"}
+{"level":"info","message":"Successfully fetched new access token","service":"aerolineas-bot","timestamp":"2025-06-08 18:33:20"}
+{"level":"info","message":"Buscando vuelos para el mes de September 2025","service":"aerolineas-bot","timestamp":"2025-06-08 18:33:20"}
+{"level":"info","message":"Buscando vuelos de BUE a MDZ para September 2025","service":"aerolineas-bot","timestamp":"2025-06-08 18:33:20"}
+{"level":"info","message":"Fetching new access token from Aerolineas website...","service":"aerolineas-bot","timestamp":"2025-06-08 18:35:24"}
+{"level":"info","message":"Successfully fetched new access token","service":"aerolineas-bot","timestamp":"2025-06-08 18:35:26"}
+{"level":"info","message":"Buscando vuelos para el mes de September 2025","service":"aerolineas-bot","timestamp":"2025-06-08 18:35:26"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para September 2025","service":"aerolineas-bot","timestamp":"2025-06-08 18:35:26"}
+{"level":"info","message":"Fetching new access token from Aerolineas website...","service":"aerolineas-bot","timestamp":"2025-06-08 18:36:54"}
+{"level":"info","message":"Successfully fetched new access token","service":"aerolineas-bot","timestamp":"2025-06-08 18:36:56"}
+{"level":"info","message":"Buscando vuelos para el mes de July 2025","service":"aerolineas-bot","timestamp":"2025-06-08 18:36:56"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para July 2025","service":"aerolineas-bot","timestamp":"2025-06-08 18:36:56"}
+{"level":"info","message":"Fetching new access token from Aerolineas website...","service":"aerolineas-bot","timestamp":"2025-06-08 18:37:50"}
+{"level":"info","message":"Successfully fetched new access token","service":"aerolineas-bot","timestamp":"2025-06-08 18:37:51"}
+{"level":"info","message":"Buscando vuelos para el mes de April 2026","service":"aerolineas-bot","timestamp":"2025-06-08 18:37:51"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para April 2026","service":"aerolineas-bot","timestamp":"2025-06-08 18:37:51"}
+{"level":"info","message":"Fetching new access token from Aerolineas website...","service":"aerolineas-bot","timestamp":"2025-06-08 18:38:11"}
+{"level":"info","message":"Successfully fetched new access token","service":"aerolineas-bot","timestamp":"2025-06-08 18:38:13"}
+{"level":"info","message":"Buscando vuelos para el mes de July 2025","service":"aerolineas-bot","timestamp":"2025-06-08 18:38:13"}
+{"level":"info","message":"Buscando vuelos de ROS a MDZ para July 2025","service":"aerolineas-bot","timestamp":"2025-06-08 18:38:13"}
