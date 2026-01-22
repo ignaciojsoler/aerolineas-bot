@@ -198,7 +198,12 @@ function displayRoundTrip(combination, index) {
     const outbound = combination.outbound;
     const returnFlight = combination.return;
     
+    // Verificar que correspondan al mismo destino
+    const destination = getAirportName(outbound.destination);
+    const origin = getAirportName(outbound.origin);
+    
     console.log(chalk.bold(`\n${index}. ${outbound.route} → ${returnFlight.route}`));
+    console.log(chalk.cyan(`   Destino: ${destination}`));
     console.log(chalk.cyan(`   Precio total: ${formatPrice(combination.totalPrice)}`));
     console.log(`   Ida: ${dayjs(outbound.date).format('DD/MM/YYYY')} ${outbound.departureTime} (${formatDuration(outbound.duration)})`);
     console.log(`   Vuelta: ${dayjs(returnFlight.date).format('DD/MM/YYYY')} ${returnFlight.departureTime} (${formatDuration(returnFlight.duration)})`);
@@ -263,18 +268,26 @@ async function main() {
         
         if (tripType === 'ROUND_TRIP') {
             console.log(chalk.bold('\nTop combinaciones de ida y vuelta:\n'));
-            analysis.recommendations.slice(0, 10).forEach((rec, index) => {
+            const topRecommendations = analysis.recommendations.slice(0, 25);
+            topRecommendations.forEach((rec, index) => {
                 displayRoundTrip(rec.combination, index + 1);
                 console.log(chalk.gray(`   💡 ${rec.reason}`));
                 console.log(chalk.gray(`   ⭐ Score: ${rec.score.toFixed(1)}/10`));
             });
+            if (analysis.recommendations.length > 25) {
+                console.log(chalk.gray(`\n   ... y ${analysis.recommendations.length - 25} combinaciones más`));
+            }
         } else {
             console.log(chalk.bold('\nTop vuelos recomendados:\n'));
-            analysis.recommendations.slice(0, 10).forEach((rec, index) => {
+            const topRecommendations = analysis.recommendations.slice(0, 20);
+            topRecommendations.forEach((rec, index) => {
                 displayFlight(rec.flight, index + 1);
                 console.log(chalk.gray(`   💡 ${rec.reason}`));
                 console.log(chalk.gray(`   ⭐ Score: ${rec.score.toFixed(1)}/10`));
             });
+            if (analysis.recommendations.length > 20) {
+                console.log(chalk.gray(`\n   ... y ${analysis.recommendations.length - 20} vuelos más`));
+            }
         }
         
         console.log(chalk.bold.blue('\n' + '='.repeat(60)));

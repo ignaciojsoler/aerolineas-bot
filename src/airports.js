@@ -1,8 +1,11 @@
 const AIRPORTS = [
-    'MDZ', 'SLA', 'BRC', 'MDQ', 'RIO', 'FTE', 'JUJ', 'NQN', 
-    'IGR', 'PMY', 'LUQ', 'TUC', 'CPC', 'USH', 'VLG', 'GRU', 
-    'FLN', 'LIM', 'BOG', 'SCL', 'MVD', 'PDP', 'CUN', 'GIG', 
-    'ADZ', 'PUJ', 'ROS', 'SNF', 'BUE', 'BUZ'
+    'MDZ', 'SLA', 'BRC', 'MDQ', 'RIO', 'FTE', 'JUJ', 'NQN',
+    'IGR', 'PMY', 'LUQ', 'TUC', 'CPC', 'USH', 'VLG', 'GRU',
+    'FLN', 'LIM', 'BOG', 'SCL', 'MVD', 'PDP', 'CUN', 'GIG',
+    'ADZ', 'PUJ', 'ROS', 'SNF', 'BUE', 'BUZ',
+    // Nuevos destinos de playa
+    'CNF', 'REC', 'FOR', 'NAT', 'SSA', 'MAO', 'CUR', 'AUA',
+    'PAP', 'SJU', 'LIR', 'TFS', 'ACE', 'FNC', 'MBJ', 'PUJ', 'GND'
 ];
 
 const AIRPORT_NAMES = {
@@ -35,8 +38,26 @@ const AIRPORT_NAMES = {
     'ROS': 'Rosario',
     'SNF': 'Santa Fe',
     'BUE': 'Buenos Aires',
-    'BUZ': 'Buzios'
+    'BUZ': 'Buzios',
+    // Nuevos destinos de playa
+    'CNF': 'Belo Horizonte / Costa de Ouro (Brasil)',
+    'REC': 'Recife, Brasil',
+    'FOR': 'Fortaleza, Brasil',
+    'NAT': 'Natal, Brasil',
+    'SSA': 'Salvador de Bahía, Brasil',
+    'MAO': 'Manaos, Brasil (cerca de playas amazónicas)',
+    'CUR': 'Curazao',
+    'AUA': 'Aruba',
+    'PAP': 'Puerto Príncipe, Haití',
+    'SJU': 'San Juan, Puerto Rico',
+    'LIR': 'Liberia, Costa Rica',
+    'TFS': 'Tenerife, España',
+    'ACE': 'Lanzarote, España',
+    'FNC': 'Funchal, Madeira, Portugal',
+    'MBJ': 'Montego Bay, Jamaica',
+    'GND': 'Grenada, Caribe'
 };
+
 
 export function isValidAirport(code) {
     return AIRPORTS.includes(code.toUpperCase());
