@@ -2,17 +2,23 @@
   "name": "aerolineas-bot",
   "version": "1.0.0",
   "description": "Bot para monitorear vuelos baratos en Aerolíneas Argentinas",
+  "type": "module",
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",
-    "dev": "nodemon src/index.js"
+    "dev": "nodemon src/index.js",
+    "cli": "node src/cli.js",
+    "search": "node src/cli.js"
   },
   "dependencies": {
+    "@google/generative-ai": "^0.24.1",
     "axios": "^1.6.7",
+    "chalk": "^4.1.2",
     "date-fns": "^4.1.0",
     "date-fns-tz": "^3.2.0",
     "dayjs": "^1.11.13",
     "dotenv": "^16.3.1",
+    "inquirer": "^8.2.7",
     "node-cron": "^3.0.2",
     "nodemailer": "^6.9.7",
     "winston": "^3.11.0"

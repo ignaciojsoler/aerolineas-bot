@@ -1,4 +1,6 @@
-require('dotenv').config();
+import 'dotenv/config';
+import { fileURLToPath } from 'url';
+import path from 'path';
 
 const config = {
     email: {
@@ -8,7 +10,10 @@ const config = {
     },
     bot: {
         checkInterval: process.env.CHECK_INTERVAL || '*/30 * * * *', // Default: cada 30 minutos
-        maxPrice: parseInt(process.env.MAX_PRICE || '70000'),
+        maxPrice: process.env.MAX_PRICE ? parseInt(process.env.MAX_PRICE) : null, // Opcional para modo AI
+    },
+    gemini: {
+        apiKey: process.env.GEMINI_API_KEY || '',
     },
     search: {
         origins: (process.env.ORIGIN || 'BUE').split(','),
@@ -23,24 +28,31 @@ const config = {
 
 // Validación básica de configuración
 const validateConfig = () => {
-    if (!config.email.user || !config.email.pass || !config.email.to) {
-        throw new Error('Faltan configuraciones de email. Por favor, configura EMAIL_USER, EMAIL_PASS y EMAIL_TO en el archivo .env');
+    // Solo validar email si se está usando el modo automático (index.js)
+    // En modo CLI, estas validaciones no son necesarias
+    if (process.env.VALIDATE_EMAIL_CONFIG !== 'false') {
+        if (!config.email.user || !config.email.pass || !config.email.to) {
+            // Solo warning, no error fatal para permitir uso en modo CLI
+            console.warn('Advertencia: Configuración de email incompleta. Necesaria para modo automático.');
+        }
     }
     if (!config.search.destinations || config.search.destinations.length === 0) {
-        throw new Error('Debes especificar al menos un destino en la configuración DESTINATIONS');
+        // Solo warning para modo CLI
+        console.warn('Advertencia: No se especificaron destinos en configuración. Usa CLI para búsquedas interactivas.');
     }
     if (!config.search.origins || config.search.origins.length === 0) {
-        throw new Error('Debes especificar al menos un origen en la configuración ORIGIN');
-    }
-    if (!config.search.months || config.search.months.length === 0) {
-        throw new Error('Debes especificar al menos un mes en la configuración MONTHS_TO_SEARCH');
+        // Solo warning para modo CLI
+        console.warn('Advertencia: No se especificaron orígenes en configuración. Usa CLI para búsquedas interactivas.');
     }
 };
 
-validateConfig();
-
-module.exports = config;
-
-const funcion = () => {
-    console.log('Esta es una función de ejemplo');
+// Solo validar si no estamos en modo CLI
+// En ESM, verificamos si el archivo actual es el punto de entrada
+const currentFile = fileURLToPath(import.meta.url);
+const mainFile = process.argv[1] ? path.resolve(process.argv[1]) : '';
+const isMainModule = currentFile === mainFile;
+if (!isMainModule || !process.argv.includes('cli')) {
+    validateConfig();
 }
+
+export default config;

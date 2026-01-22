@@ -1,16 +1,16 @@
-const axios = require('axios');
-const dayjs = require('dayjs');
-const utc = require('dayjs/plugin/utc');
-const timezone = require('dayjs/plugin/timezone');
-const config = require('./config');
-const logger = require('./logger');
+import axios from 'axios';
+import dayjs from 'dayjs';
+import utc from 'dayjs/plugin/utc.js';
+import timezone from 'dayjs/plugin/timezone.js';
+import config from './config.js';
+import logger from './logger.js';
 
 // Configure dayjs plugins
 dayjs.extend(utc);
 dayjs.extend(timezone);
 dayjs.locale('es');
 
-class FlightScraper {
+export default class FlightScraper {
     constructor() {
         this.api = axios.create({
             baseURL: config.api.baseUrl,
@@ -66,6 +66,148 @@ class FlightScraper {
 
     async ensureValidToken() {
         await this.getAccessToken();
+    }
+
+    async searchFlightsByDateRange(query) {
+        await this.ensureValidToken();
+        
+        const allFlights = [];
+        const { type, origins, destinations, dateFrom, dateTo } = query;
+        const formatDate = (date) => date.format('YYYYMMDD');
+        
+        // La API devuelve ±15 días alrededor de la fecha solicitada
+        // Calculamos puntos estratégicos cada ~15 días para cubrir todo el rango
+        const searchDates = [];
+        const daysDiff = dateTo.diff(dateFrom, 'day');
+        
+        if (daysDiff <= 30) {
+            // Si el rango es corto (≤30 días), usar la fecha del medio
+            const middleDate = dateFrom.add(Math.floor(daysDiff / 2), 'day');
+            searchDates.push(middleDate);
+        } else {
+            // Si el rango es largo, hacer requests cada ~15 días
+            let currentDate = dateFrom.clone();
+            while (currentDate.isBefore(dateTo) || currentDate.isSame(dateTo, 'day')) {
+                searchDates.push(currentDate.clone());
+                currentDate = currentDate.add(15, 'day');
+                // Asegurar que no nos pasemos del rango
+                if (currentDate.isAfter(dateTo)) {
+                    searchDates.push(dateTo.clone());
+                    break;
+                }
+            }
+        }
+        
+        logger.info(`Optimizando búsqueda: usando ${searchDates.length} fecha(s) estratégica(s) para cubrir rango ${dateFrom.format('DD/MM/YYYY')} - ${dateTo.format('DD/MM/YYYY')}`);
+        
+        // Buscar vuelos para cada combinación origen-destino usando fechas estratégicas
+        for (const origin of origins) {
+            for (const destination of destinations) {
+                if (origin === destination) continue;
+                
+                for (const searchDate of searchDates) {
+                    try {
+                        logger.info(`Buscando vuelos de ${origin} a ${destination} alrededor de ${searchDate.format('DD/MM/YYYY')} (±15 días)`);
+                        
+                        const searchParams = new URLSearchParams({
+                            adt: '2',
+                            inf: '0',
+                            chd: '0',
+                            flexDates: 'true',
+                            cabinClass: 'Economy',
+                            flightType: type
+                        });
+                        
+                        searchParams.append('leg', `${origin}-${destination}-${formatDate(searchDate)}`);
+                        
+                        if (type === 'ROUND_TRIP') {
+                            // Para ida y vuelta, usar fecha del medio del rango para vuelta
+                            const returnDate = searchDate.clone().add(7, 'day');
+                            if (returnDate.isBefore(dateTo) || returnDate.isSame(dateTo, 'day')) {
+                                searchParams.append('leg', `${destination}-${origin}-${formatDate(returnDate)}`);
+                            } else {
+                                // Si la fecha de vuelta está fuera del rango, usar la fecha máxima permitida
+                                const maxReturnDate = dateTo.clone();
+                                searchParams.append('leg', `${destination}-${origin}-${formatDate(maxReturnDate)}`);
+                            }
+                        }
+                        
+                        const response = await this.api.get(`/flights/offers?${searchParams.toString()}`);
+                        
+                        if (!response.data || !response.data.calendarOffers) {
+                            logger.warn(`No se encontraron ofertas para ${origin}-${destination} alrededor de ${searchDate.format('DD/MM/YYYY')}`);
+                            continue;
+                        }
+                        
+                        // Procesar vuelos de ida
+                        const outboundFlights = this.processFlights(
+                            response.data.calendarOffers[0],
+                            'outbound',
+                            origin,
+                            destination
+                        );
+                        
+                        // Filtrar vuelos que estén dentro del rango solicitado
+                        const filteredOutbound = outboundFlights.filter(flight => {
+                            const flightDate = dayjs(flight.date);
+                            return (flightDate.isAfter(dateFrom) || flightDate.isSame(dateFrom, 'day')) &&
+                                   (flightDate.isBefore(dateTo) || flightDate.isSame(dateTo, 'day'));
+                        });
+                        
+                        allFlights.push(...filteredOutbound);
+                        
+                        // Procesar vuelos de vuelta si es round trip
+                        if (type === 'ROUND_TRIP' && response.data.calendarOffers[1]) {
+                            const returnFlights = this.processFlights(
+                                response.data.calendarOffers[1],
+                                'return',
+                                destination,
+                                origin
+                            );
+                            
+                            // Filtrar vuelos de vuelta que estén dentro del rango
+                            const filteredReturn = returnFlights.filter(flight => {
+                                const flightDate = dayjs(flight.date);
+                                return (flightDate.isAfter(dateFrom) || flightDate.isSame(dateFrom, 'day')) &&
+                                       (flightDate.isBefore(dateTo) || flightDate.isSame(dateTo, 'day'));
+                            });
+                            
+                            allFlights.push(...filteredReturn);
+                        }
+                        
+                    } catch (error) {
+                        logger.error(`Error buscando vuelos de ${origin} a ${destination} alrededor de ${searchDate.format('DD/MM/YYYY')}:`, error.message);
+                        if (error.response) {
+                            logger.error('Detalles del error:', error.response.data);
+                        }
+                    }
+                }
+            }
+        }
+        
+        // Eliminar duplicados (por si hay overlap entre las fechas estratégicas)
+        const uniqueFlights = [];
+        const seenFlights = new Set();
+        
+        for (const flight of allFlights) {
+            const flightKey = `${flight.origin}-${flight.destination}-${flight.date}-${flight.departureTime}`;
+            if (!seenFlights.has(flightKey)) {
+                seenFlights.add(flightKey);
+                uniqueFlights.push(flight);
+            }
+        }
+        
+        // Agrupar vuelos por tipo (outbound/return) para análisis
+        const groupedFlights = {
+            outbound: uniqueFlights.filter(f => f.type === 'outbound'),
+            return: uniqueFlights.filter(f => f.type === 'return')
+        };
+        
+        return {
+            all: uniqueFlights,
+            outbound: groupedFlights.outbound,
+            return: groupedFlights.return
+        };
     }
 
     async searchFlights() {
@@ -147,12 +289,15 @@ class FlightScraper {
             }
         }
 
-        // Filtrar vuelos por precio máximo y ordenar por precio
-        const affordableFlights = allFlights
-            .filter(flight => flight.totalPrice <= config.bot.maxPrice)
-            .sort((a, b) => a.totalPrice - b.totalPrice);
-
-        return affordableFlights;
+        // Ordenar por precio (sin filtrar por maxPrice para modo AI)
+        const sortedFlights = allFlights.sort((a, b) => a.totalPrice - b.totalPrice);
+        
+        // Si hay maxPrice configurado, filtrar (para compatibilidad con modo automático)
+        if (config.bot.maxPrice) {
+            return sortedFlights.filter(flight => flight.totalPrice <= config.bot.maxPrice);
+        }
+        
+        return sortedFlights;
     }
 
     processFlights(calendarOffers, type, origin, destination) {
@@ -256,5 +401,3 @@ ${availabilityText}
 -------------------`;
     }
 }
-
-module.exports = FlightScraper;

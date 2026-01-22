@@ -1,6 +1,6 @@
-const nodemailer = require('nodemailer');
-const config = require('./config');
-const logger = require('./logger');
+import nodemailer from 'nodemailer';
+import config from './config.js';
+import logger from './logger.js';
 
 class Notifier {
     constructor() {
@@ -78,4 +78,4 @@ Para modificar la configuración de búsqueda, edita el archivo .env
     }
 }
 
-module.exports = new Notifier(); 
+export default new Notifier();
