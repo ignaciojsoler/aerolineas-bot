@@ -542,6 +542,28 @@ class TuiApp {
             return;
         }
 
+        if (item.id === 'concurrency') {
+            if (isPlus || isMinus) {
+                const delta = isPlus ? 1 : -1;
+                const current = this.state.config.bot.concurrency || 4;
+                const next = Math.min(10, Math.max(1, current + delta));
+                this.store.setConcurrency(next);
+                this.showToast(`Concurrencia: ${next}x workers`);
+            } else if (ev.name === 'enter' || ev.name === 'space') {
+                this.openInputModal({
+                    title: 'Concurrencia del Scraper (1-10)',
+                    description: 'Cantidad de consultas en paralelo (recomendado 4, máximo 10):',
+                    value: String(this.state.config.bot.concurrency || 4),
+                    onSubmit: (val) => {
+                        const next = parseInt(val, 10);
+                        this.store.setConcurrency(next);
+                        this.showToast(`Concurrencia actualizada a ${next}x workers`);
+                    }
+                });
+            }
+            return;
+        }
+
         if (item.id.startsWith('month:')) {
             if (ev.name === 'space' || ev.name === 'enter') {
                 this.store.toggleMonth(item.monthOffset);

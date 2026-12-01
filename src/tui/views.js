@@ -149,7 +149,7 @@ function renderDashboard(state, width, bodyHeight) {
 
     const summaryLines = [
         ` ${style('Orígenes:', codes.bold, codes.cyan)} ${originsPreview}   ${style('Destinos:', codes.bold, codes.cyan)} ${destPreview}`,
-        ` ${style('Meses:', codes.bold, codes.cyan)} ${monthsPreview}   ${style('Tipo:', codes.bold, codes.cyan)} ${flightTypeLabel} (${config.search.adults} adt)   ${style('Umbral:', codes.bold, codes.cyan)} ${formatARS(config.bot.maxPrice)}`
+        ` ${style('Meses:', codes.bold, codes.cyan)} ${monthsPreview}   ${style('Tipo:', codes.bold, codes.cyan)} ${flightTypeLabel} (${config.search.adults} adt)   ${style('Umbral:', codes.bold, codes.cyan)} ${formatARS(config.bot.maxPrice)}   ${style('Workers:', codes.bold, codes.cyan)} ${config.bot.concurrency}x`
     ];
 
     if (botState.isSearching) {
@@ -400,6 +400,12 @@ function getCronSettingsItems(config) {
             label: 'Pasajeros adultos',
             value: style(`${config.search.adults} adulto${config.search.adults > 1 ? 's' : ''}`, codes.white, codes.bold),
             hint: '+/- o Enter para ajustar (1-9)'
+        },
+        {
+            id: 'concurrency',
+            label: 'Concurrencia (workers paralelos)',
+            value: style(`${config.bot.concurrency || 4}x`, codes.cyan, codes.bold) + style(' (recomendado: 4, máx: 10)', codes.gray),
+            hint: '+/- o Enter para ajustar (1-10 workers)'
         }
     ];
 
@@ -435,7 +441,7 @@ function renderCronSettings(state, width, bodyHeight) {
     rows.push('');
 
     items.forEach((item, idx) => {
-        if (idx === 5) {
+        if (idx === 6) {
             rows.push(style(' ── Meses a buscar (tildar/destildar) ────────────────────────────────────', codes.cyan));
         }
         const focused = idx === cursor;

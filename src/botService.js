@@ -115,7 +115,7 @@ class BotService extends EventEmitter {
         this.emitState();
 
         try {
-            this.logger.info(`Iniciando búsqueda (${trigger}) | Umbral: $${cfg.bot.maxPrice}`);
+            this.logger.info(`Iniciando búsqueda (${trigger}) | Umbral: $${cfg.bot.maxPrice} | Workers: ${cfg.bot.concurrency || 4}x`);
             const flights = await this.scraper.searchFlights({
                 onProgress: (progress) => {
                     this.state.progress = progress;

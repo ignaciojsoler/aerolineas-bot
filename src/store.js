@@ -44,6 +44,11 @@ function buildSeedConfig(env = process.env) {
     const rawInterval = (env.CHECK_INTERVAL || '*/30 * * * *').trim();
     const checkInterval = cron.validate(rawInterval) ? rawInterval : '*/30 * * * *';
 
+    const parsedConcurrency = parseInt(env.SCRAPER_CONCURRENCY || '4', 10);
+    const concurrency = Number.isInteger(parsedConcurrency) && parsedConcurrency >= 1 && parsedConcurrency <= 10
+        ? parsedConcurrency
+        : 4;
+
     return {
         email: {
             enabled: hasCompleteEmail,
@@ -54,7 +59,8 @@ function buildSeedConfig(env = process.env) {
         bot: {
             cronEnabled: true,
             checkInterval,
-            maxPrice
+            maxPrice,
+            concurrency
         },
         search: {
             origins: parseCsvCodes(env.ORIGIN, ['BUE']),
@@ -86,7 +92,10 @@ function normalizeConfig(raw, seed) {
                 : seed.bot.checkInterval,
             maxPrice: Number.isFinite(Number(raw?.bot?.maxPrice)) && Number(raw.bot.maxPrice) > 0
                 ? Math.round(Number(raw.bot.maxPrice))
-                : seed.bot.maxPrice
+                : seed.bot.maxPrice,
+            concurrency: Number.isInteger(Number(raw?.bot?.concurrency)) && Number(raw?.bot?.concurrency) >= 1 && Number(raw?.bot?.concurrency) <= 10
+                ? Number(raw.bot.concurrency)
+                : seed.bot.concurrency
         },
         search: {
             origins: Array.isArray(raw?.search?.origins)
@@ -288,6 +297,16 @@ function createStore(configPath = DEFAULT_CONFIG_PATH, env = process.env) {
             }
             return commit((draft) => {
                 draft.search.adults = num;
+            });
+        },
+
+        setConcurrency(concurrency) {
+            const num = parseInt(concurrency, 10);
+            if (!Number.isInteger(num) || num < 1 || num > 10) {
+                throw new Error('La concurrencia debe estar entre 1 y 10 workers');
+            }
+            return commit((draft) => {
+                draft.bot.concurrency = num;
             });
         },
 

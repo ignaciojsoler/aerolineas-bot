@@ -77,5 +77,6 @@ describe('Persistent Config Store', () => {
         assert.throws(() => store.setCheckInterval('invalid cron'), /inválida/);
         assert.throws(() => store.addCustomAirport('AB', 'Corto'), /3 letras/);
         assert.throws(() => store.setAdults(0), /entre 1 y 9/);
+        assert.throws(() => store.setConcurrency(11), /entre 1 y 10/);
     });
 });

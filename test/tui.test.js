@@ -192,8 +192,11 @@ describe('Terminal UI Keys, Layout & Interactions', () => {
         stdin.emit('data', ' '); // Desactiva cron
         stdin.emit('data', '\x1b[B\x1b[B'); // Ir a Umbral de precio
         stdin.emit('data', '+'); // +5000
+        stdin.emit('data', '\x1b[B\x1b[B\x1b[B'); // Ir a Concurrencia
+        stdin.emit('data', '+'); // 4 -> 5
         assert.equal(store.getConfig().bot.cronEnabled, false);
         assert.equal(store.getConfig().bot.maxPrice, 65000);
+        assert.equal(store.getConfig().bot.concurrency, 5);
 
         // Presionar 'e' para activar Email sin credenciales -> redirige a Email & Key
         stdin.emit('data', 'e');
