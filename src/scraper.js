@@ -2,18 +2,19 @@ const axios = require('axios');
 const dayjs = require('dayjs');
 const utc = require('dayjs/plugin/utc');
 const timezone = require('dayjs/plugin/timezone');
-const config = require('./config');
+require('dayjs/locale/es');
+const store = require('./store');
 const logger = require('./logger');
 
-// Configure dayjs plugins
 dayjs.extend(utc);
 dayjs.extend(timezone);
 dayjs.locale('es');
 
 class FlightScraper {
     constructor() {
+        const cfg = store.getConfig();
         this.api = axios.create({
-            baseURL: config.api.baseUrl,
+            baseURL: cfg.api.baseUrl,
             headers: {
                 'Content-Type': 'application/json',
                 'Accept': 'application/json',
@@ -22,44 +23,44 @@ class FlightScraper {
         });
         this.token = null;
         this.tokenExpiry = null;
+        this.lastStats = {
+            scannedOffers: 0,
+            matchedCount: 0,
+            routeRequests: 0
+        };
     }
 
     async getAccessToken() {
         try {
-            // If we have a valid token, return it
             if (this.token && this.tokenExpiry && dayjs().isBefore(this.tokenExpiry)) {
                 return this.token;
             }
 
-            logger.info('Fetching new access token from Aerolineas website...');
-            const response = await axios.get('https://www.aerolineas.com.ar/');
+            logger.info('Obteniendo token de acceso desde Aerolíneas Argentinas...');
+            const response = await axios.get('https://www.aerolineas.com.ar/', { timeout: 20000 });
             const html = response.data;
 
-            // Extract token using regex
             const tokenMatch = html.match(/window\.__ACCESS_TOKEN__\s*=\s*"([^"]+)"/);
             if (!tokenMatch || !tokenMatch[1]) {
-                throw new Error('Could not find access token in response');
+                throw new Error('No se encontró el token de acceso en la respuesta de Aerolíneas');
             }
 
             const token = tokenMatch[1];
-            
-            // Decode the JWT token to get expiration
             const tokenParts = token.split('.');
             if (tokenParts.length !== 3) {
-                throw new Error('Invalid token format');
+                throw new Error('Formato de token JWT inválido');
             }
 
             const payload = JSON.parse(Buffer.from(tokenParts[1], 'base64').toString());
             this.tokenExpiry = dayjs.unix(payload.exp);
             this.token = token;
 
-            // Update the axios instance with the new token
             this.api.defaults.headers['Authorization'] = `Bearer ${token}`;
-            
-            logger.info('Successfully fetched new access token');
+
+            logger.info('Token de acceso obtenido correctamente');
             return token;
         } catch (error) {
-            logger.error('Error fetching access token:', error.message);
+            logger.error(`Error obteniendo token de acceso: ${error.message}`);
             throw error;
         }
     }
@@ -68,89 +69,126 @@ class FlightScraper {
         await this.getAccessToken();
     }
 
-    async searchFlights() {
-        // Ensure we have a valid token before searching
-        await this.ensureValidToken();
-        
-        const allFlights = [];
-        const monthsToSearch = config.search.months || [1]; // Por defecto busca solo el próximo mes si no se especifica
+    async searchFlights({ onProgress } = {}) {
+        const cfg = store.getConfig();
+        const origins = cfg.search.origins || [];
+        const destinations = cfg.search.destinations || [];
+        const monthsToSearch = cfg.search.months && cfg.search.months.length > 0 ? cfg.search.months : [1];
+        const maxPrice = cfg.bot.maxPrice;
+        const onlyOneWay = Boolean(cfg.search.onlyOneWay);
+        const adults = String(cfg.search.adults || 2);
 
-        // Buscar vuelos para cada mes, origen y destino
+        if (origins.length === 0) {
+            throw new Error('Debes seleccionar al menos un aeropuerto de origen');
+        }
+        if (destinations.length === 0) {
+            throw new Error('Debes seleccionar al menos un aeropuerto de destino');
+        }
+
+        this.api.defaults.baseURL = cfg.api.baseUrl;
+
+        await this.ensureValidToken();
+
+        const allFlights = [];
+        let scannedOffers = 0;
+
+        // Calcular total de combinaciones válidas para barra de progreso
+        const validPairs = [];
+        for (const origin of origins) {
+            for (const destination of destinations) {
+                if (origin !== destination) {
+                    validPairs.push([origin, destination]);
+                }
+            }
+        }
+
+        const totalRequests = monthsToSearch.length * validPairs.length;
+        let currentRequest = 0;
+
+        const formatDate = (date) => date.format('YYYYMMDD');
+
         for (const monthsAhead of monthsToSearch) {
             let searchDate;
             if (monthsAhead === 0) {
-                // Si es el mes actual, comenzar desde hoy
                 searchDate = dayjs();
             } else {
-                // Para meses futuros, comenzar desde el primer día del mes
                 searchDate = dayjs().add(monthsAhead, 'month').startOf('month');
             }
             const returnDate = searchDate.add(30, 'day');
+            const monthLabel = searchDate.format('MMM YYYY');
 
-            logger.info(`Buscando vuelos para el mes de ${searchDate.format('MMMM YYYY')} desde el día ${searchDate.format('DD')}`);
+            logger.info(`Buscando vuelos para ${searchDate.format('MMMM YYYY')} desde el día ${searchDate.format('DD')}`);
 
-            const formatDate = (date) => date.format('YYYYMMDD');
+            for (const [origin, destination] of validPairs) {
+                currentRequest += 1;
+                if (typeof onProgress === 'function') {
+                    onProgress({
+                        current: currentRequest,
+                        total: totalRequests,
+                        origin,
+                        destination,
+                        monthLabel
+                    });
+                }
 
-            for (const origin of config.search.origins) {
-                for (const destination of config.search.destinations) {
-                    if (origin === destination) continue; // Evitar buscar vuelos al mismo aeropuerto
-                    try {
-                        logger.info(`Buscando vuelos de ${origin} a ${destination} para ${searchDate.format('MMMM YYYY')}`);
+                try {
+                    logger.info(`Consultando ${origin} -> ${destination} (${monthLabel})`);
 
-                        const searchParams = new URLSearchParams({
-                            adt: '2',
-                            inf: '0',
-                            chd: '0',
-                            flexDates: 'true',
-                            cabinClass: 'Economy',
-                            flightType: process.env.ONLY_DESTINATIONS ? 'ONE_WAY' : 'ROUND_TRIP'
-                        });
+                    const searchParams = new URLSearchParams({
+                        adt: adults,
+                        inf: '0',
+                        chd: '0',
+                        flexDates: 'true',
+                        cabinClass: 'Economy',
+                        flightType: onlyOneWay ? 'ONE_WAY' : 'ROUND_TRIP'
+                    });
 
-                        searchParams.append('leg', `${origin}-${destination}-${formatDate(searchDate)}`);
-                        if (!process.env.ONLY_DESTINATIONS) {
-                            searchParams.append('leg', `${destination}-${origin}-${formatDate(returnDate)}`);
-                        }
+                    searchParams.append('leg', `${origin}-${destination}-${formatDate(searchDate)}`);
+                    if (!onlyOneWay) {
+                        searchParams.append('leg', `${destination}-${origin}-${formatDate(returnDate)}`);
+                    }
 
-                        const response = await this.api.get(`/flights/offers?${searchParams.toString()}`);
-                        logger.debug('Payload:', `/flights/offers?${searchParams.toString()}`);
+                    const response = await this.api.get(`/flights/offers?${searchParams.toString()}`, { timeout: 20000 });
 
-                        if (!response.data || !response.data.calendarOffers) {
-                            logger.warn(`No se encontraron ofertas para ${origin}-${destination} en ${searchDate.format('MMMM YYYY')}`);
-                            continue;
-                        }
+                    if (!response.data || !response.data.calendarOffers) {
+                        logger.warn(`Sin ofertas para ${origin}-${destination} en ${monthLabel}`);
+                        continue;
+                    }
 
-                        // Procesar vuelos de ida
-                        const outboundFlights = this.processFlights(
-                            response.data.calendarOffers[0],
-                            'outbound',
-                            origin,
-                            destination
-                        );
+                    const outboundFlights = this.processFlights(
+                        response.data.calendarOffers[0],
+                        'outbound',
+                        origin,
+                        destination
+                    );
+                    scannedOffers += outboundFlights.length;
+                    allFlights.push(...outboundFlights);
 
-                        // Procesar vuelos de vuelta
+                    if (!onlyOneWay && response.data.calendarOffers[1]) {
                         const returnFlights = this.processFlights(
                             response.data.calendarOffers[1],
                             'return',
                             destination,
                             origin
                         );
-
-                        allFlights.push(...outboundFlights, ...returnFlights);
-
-                    } catch (error) {
-                        logger.error(`Error buscando vuelos de ${origin} a ${destination} para ${searchDate.format('MMMM YYYY')}:`, error.message);
-                        if (error.response) {
-                            logger.error('Detalles del error:', error.response.data);
-                        }
+                        scannedOffers += returnFlights.length;
+                        allFlights.push(...returnFlights);
                     }
+                } catch (error) {
+                    logger.error(`Error buscando ${origin}-${destination} (${monthLabel}): ${error.message}`);
                 }
             }
         }
 
-        // Filtrar vuelos por precio máximo y ordenar por precio
         const affordableFlights = allFlights
-            .filter(flight => flight.totalPrice <= config.bot.maxPrice)
+            .filter((flight) => flight.totalPrice <= maxPrice)
             .sort((a, b) => a.totalPrice - b.totalPrice);
+
+        this.lastStats = {
+            scannedOffers,
+            matchedCount: affordableFlights.length,
+            routeRequests: totalRequests
+        };
 
         return affordableFlights;
     }
@@ -159,8 +197,8 @@ class FlightScraper {
         if (!calendarOffers || !Array.isArray(calendarOffers)) return [];
 
         return calendarOffers
-            .filter(offer => offer.leg && offer.offerDetails) // Filtrar ofertas válidas
-            .map(offer => {
+            .filter((offer) => offer.leg && offer.offerDetails && offer.leg.segments && offer.leg.segments[0])
+            .map((offer) => {
                 const flight = offer.leg.segments[0];
                 const offerDetails = offer.offerDetails;
                 const totalPrice = offerDetails.fare.total;
@@ -176,9 +214,6 @@ class FlightScraper {
                 const fareBasis = offerDetails.fareBasis;
                 const baseFare = offerDetails.fare.baseFare;
                 const taxes = offerDetails.fare.taxes;
-
-                // Log para debug
-                logger.info(`Vuelo encontrado: ${origin}-${destination} | ${date} | ${departureTime} | $${totalPrice} | ${seatsAvailable} asientos | ${lowAvailability ? 'ÚLTIMAS PLAZAS' : 'DISPONIBLE'}`);
 
                 return {
                     type,
@@ -198,7 +233,6 @@ class FlightScraper {
                     fareBasis,
                     baseFare,
                     taxes,
-                    // Agregar información formateada para el email
                     formattedInfo: this.formatFlightInfo({
                         type,
                         route: `${origin}-${destination}`,
@@ -220,9 +254,9 @@ class FlightScraper {
     formatFlightInfo(flight) {
         const formatDateSimple = (dateStr) => {
             return dayjs(dateStr)
-              .tz('America/Argentina/Buenos_Aires')
-              .format('DD/MM/YYYY');
-          };
+                .tz('America/Argentina/Buenos_Aires')
+                .format('DD/MM/YYYY');
+        };
 
         const formatPrice = (price) => {
             return new Intl.NumberFormat('es-AR', {
@@ -242,7 +276,7 @@ class FlightScraper {
         const availabilityText = flight.lowAvailability ? '⚠️ ÚLTIMAS PLAZAS' : '✅ DISPONIBLE';
         const cabinClassText = flight.cabinClass === 'Economy' ? 'Económica' : flight.cabinClass;
         const durationText = formatDuration(flight.duration);
-        console.log('test: ', formatDateSimple(flight.date).toString());
+
         return `
 🛫 VUELO DE ${typeText} - ${flight.route}
 📅 ${formatDateSimple(flight.date)}

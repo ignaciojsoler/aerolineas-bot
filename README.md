@@ -1,67 +1,66 @@
 # Aerolíneas Bot
 
-Bot para monitorear y encontrar vuelos baratos en Aerolíneas Argentinas.
+Bot con **Terminal UI interactiva** para monitorear y encontrar vuelos baratos en Aerolíneas Argentinas.
 
 ## Características
 
-- Búsqueda automática de vuelos en Aerolíneas Argentinas
-- Notificaciones por email cuando se encuentran vuelos baratos
-- Monitoreo periódico configurable
-- Logging de actividades
-- Configuración mediante variables de entorno
+- **UI de terminal interactiva** (navegación con teclado, pestañas, checklists y modales)
+- **Múltiples orígenes y destinos** tildables/destildables, filtro rápido (`/`) y soporte para códigos IATA personalizados (`+`)
+- **Umbral de precio máximo** editable en tiempo real
+- **Cron configurable**: activar/desactivar búsqueda automática con presets o expresión cron personalizada y cuenta regresiva en vivo
+- **Notificaciones por Email (Gmail)**: activar/desactivar, configurar remitente, **Key / App Password** (enmascarada) y destinatarios, con prueba de envío SMTP integrada
+- **Persistencia automática**: todas las configuraciones se guardan en `data/bot-config.json` y se recuerdan en cada inicio
+- **Modo headless** opcional (`npm run headless`) para servidores sin UI
 
 ## Requisitos
 
-- Node.js 16 o superior
-- npm o yarn
+- Node.js 18 o superior
+- npm
 
 ## Instalación
 
-1. Clonar el repositorio:
-```bash
-git clone https://github.com/tu-usuario/aerolineas-bot.git
-cd aerolineas-bot
-```
-
-2. Instalar dependencias:
 ```bash
 npm install
 ```
 
-3. Configurar variables de entorno:
-Crear un archivo `.env` en la raíz del proyecto con las siguientes variables:
-```env
-EMAIL_USER=tu_email@gmail.com
-EMAIL_PASS=tu_contraseña_de_aplicacion
-EMAIL_TO=email_destino@ejemplo.com
-CHECK_INTERVAL=*/30 * * * *  # Ejemplo: cada 30 minutos
-MAX_PRICE=50000  # Precio máximo en pesos para considerar un vuelo como "barato"
-```
+Opcionalmente, podés copiar `.env.example` a `.env` para precargar valores iniciales en el primer arranque.
 
 ## Uso
 
-Para iniciar el bot en modo desarrollo:
-```bash
-npm run dev
-```
+Iniciar la Terminal UI:
 
-Para iniciar el bot en producción:
 ```bash
 npm start
 ```
 
-## Configuración
+Iniciar en modo headless (sin UI interactiva):
 
-El bot se puede configurar mediante las siguientes variables de entorno:
+```bash
+npm run headless
+```
 
-- `EMAIL_USER`: Email del remitente (Gmail)
-- `EMAIL_PASS`: Contraseña de aplicación de Gmail
-- `EMAIL_TO`: Email del destinatario de las notificaciones
-- `CHECK_INTERVAL`: Intervalo de verificación en formato cron
-- `MAX_PRICE`: Precio máximo en pesos para considerar un vuelo como "barato"
+Ejecutar pruebas:
 
-## Notas
+```bash
+npm test
+```
 
-- Para usar Gmail, necesitas generar una "contraseña de aplicación" en la configuración de seguridad de tu cuenta de Google
-- El bot utiliza Puppeteer para el web scraping, por lo que requiere una conexión estable a internet
-- Se recomienda usar un servidor con Node.js para mantener el bot funcionando 24/7 
+## Atajos de teclado en la UI
+
+- `1` - `5` / `←` `→` / `Tab`: Cambiar entre pestañas (*Resumen*, *Orígenes*, *Destinos*, *Cron & Precio*, *Email & Key*)
+- `↑` / `↓`: Mover cursor por opciones, aeropuertos o resultados
+- `Space` / `Enter`: Tildar, destildar, ejecutar acción o editar opción
+- `+` / `-`: Ajuste rápido de valores (umbral de precio, frecuencia, pasajeros) en *Cron & Precio*
+- `/`: Filtrar aeropuertos por código o ciudad
+- `A` / `N`: Tildar todos / destildar todos (en listas de aeropuertos)
+- `+`: Agregar código IATA personalizado
+- `S`: Ejecutar búsqueda manual ahora
+- `C`: Activar / desactivar Cron
+- `E`: Activar / desactivar Email
+- `V` / `T`: Mostrar/ocultar Key y enviar email de prueba (en pestaña *Email & Key*)
+- `?`: Ver ayuda
+- `Q` / `Ctrl+C`: Salir
+
+## Notas sobre Gmail (Key / App Password)
+
+Para activar las notificaciones por Gmail necesitás generar una **Contraseña de aplicación** (16 caracteres) en la configuración de seguridad de tu cuenta de Google (`myaccount.google.com/apppasswords`) e ingresarla en la pestaña **[5] Email & Key**.

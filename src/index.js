@@ -1,40 +1,46 @@
-require('dotenv').config();
-const cron = require('node-cron');
-const FlightScraper = require('./scraper');
-const notifier = require('./notifier');
+const store = require('./store');
 const logger = require('./logger');
-const config = require('./config');
+const notifier = require('./notifier');
+const BotService = require('./botService');
+const TuiApp = require('./tui/app');
 
-// Crear directorio de logs si no existe
-const fs = require('fs');
-const path = require('path');
-if (!fs.existsSync('logs')) {
-    fs.mkdirSync('logs');
-}
+const args = process.argv.slice(2);
+const isHeadless = args.includes('--headless') || process.env.HEADLESS === 'true';
 
-// Crear una instancia del scraper
-const scraper = new FlightScraper();
+const botService = new BotService({ store, notifier, logger });
 
-// Función para verificar vuelos
-async function checkFlights() {
-    try {
-        logger.info('Iniciando búsqueda de vuelos...');
-        const flights = await scraper.searchFlights();
-        
-        if (flights.length > 0) {
-            logger.info(`Se encontraron ${flights.length} vuelos por debajo de $${config.bot.maxPrice}`);
-            await notifier.sendNotification(flights);
-        } else {
-            logger.info('No se encontraron vuelos por debajo del precio máximo configurado');
-        }
-    } catch (error) {
-        logger.error('Error en la búsqueda de vuelos:', error);
+if (isHeadless) {
+    logger.enableConsole();
+    logger.info('Iniciando Aerolíneas Bot en modo headless...');
+    botService.init();
+
+    if (store.getConfig().bot.cronEnabled) {
+        logger.info(`Cron activo: ${store.getConfig().bot.checkInterval}`);
+    } else {
+        logger.warn('Cron desactivado en configuración');
     }
+
+    botService.runSearchNow('startup');
+
+    const shutdown = () => {
+        logger.info('Deteniendo bot...');
+        botService.destroy();
+        process.exit(0);
+    };
+    process.on('SIGINT', shutdown);
+    process.on('SIGTERM', shutdown);
+} else {
+    const app = new TuiApp({ store, botService, notifier, logger });
+
+    const onFatal = (err) => {
+        app.stop();
+        console.error('Error inesperado en la UI:', err);
+        process.exit(1);
+    };
+
+    process.on('SIGINT', () => app.stop(0));
+    process.on('SIGTERM', () => app.stop(0));
+    process.on('uncaughtException', onFatal);
+
+    app.start();
 }
-
-// Programar la búsqueda según el intervalo configurado
-logger.info(`Programando búsqueda de vuelos cada ${config.bot.checkInterval}`);
-cron.schedule(config.bot.checkInterval, checkFlights);
-
-// Ejecutar una búsqueda inicial
-checkFlights(); 
